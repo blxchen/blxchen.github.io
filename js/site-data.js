@@ -13,7 +13,7 @@ window.SITE_DATA = {
       "subtitle": "Navigation research"
     },
     "shortBio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His current work and interests span urban GNSS and 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS.",
-    "headshot": "assets/headshot-placeholder.svg",
+    "headshot": "assets/brandon-chen.png",
     "heroImage": "assets/orbital-horizon.webp",
     "heroCredit": null,
     "links": [
@@ -798,7 +798,7 @@ window.SITE_DATA = {
       "slug": "brandon-chen",
       "name": "Brandon Ling-Xuan Chen",
       "role": "Research Assistant, Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University",
-      "photo": "assets/headshot-placeholder.svg",
+      "photo": "assets/brandon-chen.png",
       "bio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His current work and interests span urban GNSS and 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS.",
       "email": "chen.brandon1213@gmail.com",
       "orcid": "https://orcid.org/0009-0007-6761-0259",

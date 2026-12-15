@@ -1,0 +1,124 @@
+/* Shared academic navigation and footer treatment. */
+body .site-header,
+body:not([data-page="home"]) .site-header,
+body .site-header.is-light,
+body .site-header.is-scrolled,
+body[data-page="home"] .site-header.is-light.is-scrolled {
+  top: 14px !important;
+  left: 50% !important;
+  right: auto !important;
+  width: min(1380px,calc(100% - 36px)) !important;
+  height: 72px !important;
+  transform: translateX(-50%);
+  border: 1px solid rgba(225,232,251,.25) !important;
+  border-radius: 999px;
+  background: rgba(23,29,67,.94) !important;
+  box-shadow: 0 16px 38px rgba(13,18,43,.2) !important;
+  backdrop-filter: blur(18px);
+}
+body .site-header .site-header-inner,
+body .site-header.is-light .site-header-inner,
+body .site-header.is-scrolled .site-header-inner {
+  width: calc(100% - 32px) !important;
+  min-height: 70px !important;
+  margin-inline: auto !important;
+}
+body .site-header .site-brand { display: inline-flex; align-items: center; gap: .72rem; text-decoration: none; }
+body .site-header .site-brand::before { display: none !important; }
+.site-brand-mark { display: block; flex: none; width: 40px; height: 40px; }
+body .site-header .site-brand-name,
+body:not([data-page="home"]) .site-header .site-brand-name {
+  display: block !important;
+  color: #fff !important;
+  font: 500 1.26rem/1 "Fraunces","Charis SIL",Georgia,serif !important;
+  letter-spacing: -.025em;
+}
+body .site-header .site-brand-name small {
+  display: block;
+  margin-top: .3rem;
+  color: #c8d0ed !important;
+  font: 600 .56rem/1.15 "Mulish","Libre Franklin",sans-serif !important;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+body .site-header .primary-nav { width: auto; background: transparent; }
+body .site-header .nav-item > a,
+body:not([data-page="home"]) .site-header .nav-item > a,
+body .site-header.is-light .nav-item > a,
+body .site-header.is-scrolled .nav-item > a {
+  min-height: 54px !important;
+  padding-inline: .7rem !important;
+  border-radius: 999px;
+  color: #eef0fb !important;
+  font: 700 .78rem/1 "Mulish","Libre Franklin",sans-serif !important;
+  text-transform: none !important;
+  letter-spacing: 0;
+}
+body .site-header .nav-item > a::after { display: none; }
+body .site-header .nav-item.current > a,
+body .site-header .nav-item > a:hover,
+body .site-header .nav-item > a:focus-visible { background: rgba(224,231,250,.13); color: #fff !important; }
+body .site-header .nav-item.has-menu.current { border-radius: 999px; background: rgba(224,231,250,.13); }
+body .site-header .nav-item.has-menu.current > a,
+body .site-header .nav-item.has-menu.current .nav-expand { background: transparent; }
+body .site-header .nav-item.has-menu > a { padding-right: .2rem !important; border-radius: 999px 0 0 999px; }
+body .site-header .nav-expand {
+  width: 30px;
+  height: 38px;
+  margin: 0 .2rem 0 0;
+  border-radius: 999px;
+  color: #eef0fb !important;
+}
+body .site-header .nav-expand:hover,
+body .site-header .nav-expand:focus-visible,
+body .site-header .nav-expand[aria-expanded="true"] { background: rgba(224,231,250,.13); }
+.nav-chevron { display: block; width: 7px; height: 7px; margin-top: -3px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .2s ease; }
+.nav-expand[aria-expanded="true"] .nav-chevron { margin-top: 3px; transform: rotate(225deg); }
+body .site-header .nav-item:last-child > a { min-height: 39px !important; margin-left: .5rem; padding-inline: 1.1rem !important; background: #d4a17c; color: #1a2142 !important; }
+body .site-header .nav-item:last-child > a:hover { background: #f0c3a0; color: #1a2142 !important; }
+body .site-header .subnav,
+body .site-header.is-light .subnav { top: calc(100% + 9px); border: 1px solid #526092; border-radius: 14px; background: #202a56; box-shadow: 0 16px 40px rgba(13,18,43,.24); }
+body .site-header .subnav a { border-radius: 8px; }
+
+.footer-brand-block strong {
+  max-width: 370px;
+  color: #f0f3fc;
+  font: 400 clamp(1.9rem,2.4vw,2.7rem)/1.15 "Fraunces","Charis SIL",Georgia,serif !important;
+  letter-spacing: -.035em;
+}
+.footer-brand-field { display: block; margin: .8rem 0 1.8rem; color: #d4a17c; font: 600 .67rem/1.4 "Mulish","Libre Franklin",sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+.people-profile-links { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.5rem 0 2rem; }
+.people-profile-links a { display: inline-flex; align-items: center; gap: .45rem; padding: .5rem .75rem; border: 1px solid #bfcdd2; border-radius: 999px; color: #193044; font: 700 .76rem/1.2 "Libre Franklin",sans-serif; text-decoration: none; }
+.people-profile-links a:hover { border-color: #c87935; color: #a3521e; }
+.people-profile-links a span { color: #a3521e; font-weight: 400; }
+
+@media (max-width: 1120px) {
+  body .site-header .primary-nav,
+  body .site-header.is-light .primary-nav,
+  body:not([data-page="home"]) .site-header .primary-nav {
+    top: calc(100% + 10px) !important;
+    left: auto !important;
+    right: 0 !important;
+    width: min(370px,calc(100vw - 36px)) !important;
+    max-height: calc(100svh - 102px);
+    padding: .75rem !important;
+    border: 1px solid #526092 !important;
+    border-radius: 18px;
+    background: #202a56 !important;
+    box-shadow: 0 20px 45px rgba(13,18,43,.28);
+  }
+  body .site-header .nav-item.has-menu > a { padding-right: 48px !important; border-radius: 10px; }
+  body .site-header .nav-item.has-menu.current { border-radius: 10px; }
+  body .site-header .nav-item.has-menu .nav-expand { top: 3px; right: 3px; width: 40px; height: 40px; }
+  body .site-header .nav-item > a { min-height: 44px !important; border-radius: 10px; }
+  body .site-header .nav-item:last-child > a { margin: .4rem 0; }
+  body .site-header .subnav { border-radius: 10px; background: #171d43; }
+}
+@media (max-width: 760px) {
+  body .site-header,body .site-header.is-scrolled { top: 10px !important; width: calc(100% - 20px) !important; height: 62px !important; }
+  body .site-header .site-header-inner { width: calc(100% - 26px) !important; min-height: 60px !important; }
+  .site-brand-mark { width: 34px; height: 34px; }
+  body .site-header .site-brand-name { font-size: 1.09rem !important; }
+  body .site-header .site-brand-name small { font-size: .48rem !important; }
+}
+@media (prefers-reduced-motion: reduce) { .nav-chevron { transition: none; } }

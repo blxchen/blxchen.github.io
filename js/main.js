@@ -72,7 +72,7 @@
     return `
       <li class="nav-item ${children.length ? "has-menu" : ""} ${isCurrent ? "current" : ""}">
         <a href="${url(item.url)}" ${isCurrent ? 'aria-current="page"' : ""}>${text(item.label)}</a>
-        ${children.length ? `<button class="nav-expand" type="button" aria-label="Toggle ${attr(item.label)} menu" aria-expanded="false" aria-controls="${menuId}">⌄</button><div class="subnav" id="${menuId}">${children.map((child) => `<a href="${url(child.url)}">${text(child.label)}</a>`).join("")}</div>` : ""}
+        ${children.length ? `<button class="nav-expand" type="button" aria-label="Toggle ${attr(item.label)} menu" aria-expanded="false" aria-controls="${menuId}"><span class="nav-chevron" aria-hidden="true"></span></button><div class="subnav" id="${menuId}">${children.map((child) => `<a href="${url(child.url)}">${text(child.label)}</a>`).join("")}</div>` : ""}
       </li>
     `;
   }
@@ -83,7 +83,7 @@
       <header class="site-header" id="top">
         <a class="skip-link" href="#main">Skip to content</a>
         <div class="site-header-inner">
-          <a href="${url("index.html")}" class="site-brand" aria-label="Brandon Chen home"><span class="site-brand-name">B.L. Chen<small>Positioning · Navigation · Timing</small></span></a>
+          <a href="${url("index.html")}" class="site-brand" aria-label="Brandon Ling-Xuan Chen home"><img class="site-brand-mark" src="${asset("assets/brandon-mark.svg")}" alt=""><span class="site-brand-name">B. L. Chen<small>Positioning · Navigation · Timing</small></span></a>
           <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
             <span></span><span></span><span></span>
           </button>
@@ -115,7 +115,8 @@
         <div class="footer-statement"><span class="eyebrow">Connect / Research / Navigate</span><h2>Let’s make positioning<br><em>more certain.</em></h2><a href="mailto:${data.contact.email}">Start a conversation <span aria-hidden="true">↗</span></a></div>
         <div class="footer-upper">
           <div class="footer-brand-block">
-            <strong>BRANDON<br>CHEN<span class="footer-period">.</span></strong>
+            <strong>Brandon Ling-Xuan Chen</strong>
+            <span class="footer-brand-field">Positioning · Navigation · Timing</span>
             <p>Research in GNSS, positioning, navigation and timing.</p>
             <p>Personal academic website. Affiliations are listed on the CV.</p>
             <p>${text(data.contact.location)}</p>
@@ -1122,6 +1123,17 @@
     `;
   }
 
+  function profileLinks(person) {
+    return [
+      ["Email", person.email ? `mailto:${person.email}` : ""],
+      ["LinkedIn", person.linkedin],
+      ["ORCID", person.orcid],
+      ["GitHub", person.github],
+      ["Scopus", person.scopusUrl],
+      ["External profile", person.sourceUrl]
+    ].filter(([, href]) => href).map(([label, href]) => `<a href="${attr(href)}"${href.startsWith("mailto:") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${label}<span aria-hidden="true">↗</span></a>`).join("");
+  }
+
   function renderPeopleDraft() {
     const owner = resolvedTeamMember(data.team.find((person) => person.slug === "brandon-chen") || data.team[0]);
     const connections = data.team.filter((person) => person.slug !== owner.slug).map(resolvedTeamMember);
@@ -1132,10 +1144,11 @@
         <div class="people-draft-hero-art" aria-hidden="true"><img src="${asset("assets/city-isometric.svg")}" alt=""><span>Research network / Hong Kong</span></div>
       </div></section>
       <section class="people-draft-section"><div class="draft-shell"><div class="people-draft-heading"><div><p class="draft-section-label">01 / Profile</p><h2>Researcher</h2></div><p>Positioning, navigation, and timing across urban and low Earth orbit environments.</p></div>
-        <a class="people-draft-owner reveal" href="${url(owner.url)}"><span class="people-draft-monogram" aria-hidden="true">BC<small>GNSS / PNT</small></span><span class="people-draft-owner-copy"><small>Research Assistant / IPNL, PolyU</small><h3>${text(owner.name)}</h3><p>${text(owner.bio)}</p><span class="people-draft-tags"><i>Urban GNSS</i><i>LEO PNT</i><i>PNT security</i></span></span><span class="people-draft-owner-link">View profile <b aria-hidden="true">↗</b></span></a>
+        <a class="people-draft-owner reveal" href="${url(owner.url)}"><span class="people-draft-owner-photo"><img src="${researcherPhoto(owner)}" alt="Portrait of ${attr(owner.name)}"></span><span class="people-draft-owner-copy"><small>Research Assistant / IPNL, PolyU</small><h3>${text(owner.name)}</h3><p>${text(owner.bio)}</p><span class="people-draft-tags"><i>Urban GNSS</i><i>LEO PNT</i><i>PNT security</i></span></span><span class="people-draft-owner-link">View profile <b aria-hidden="true">↗</b></span></a>
+        <div class="people-draft-social" aria-label="Brandon Chen profile links">${profileLinks(owner)}</div>
         <div class="people-draft-record"><span>${String(ownerPapers).padStart(2, "0")} current research records</span><span>Profile details from the current CV</span></div>
       </div></section>
-      <section class="people-draft-section people-draft-connections"><div class="draft-shell"><div class="people-draft-heading"><div><p class="draft-section-label">02 / Connections</p><h2>Mentors &amp; co-authors</h2></div><p>People shown here have their own institutional roles. This is a record of research connections, not a lab roster.</p></div><div class="people-draft-grid">${connections.map((person) => { const relationship = person.slug === "li-ta-hsu" ? "Research mentor & co-author" : "Research co-author"; return `<a class="people-draft-person reveal" href="${url(person.url)}"><span class="people-draft-person-photo"><img src="${researcherPhoto(person)}" loading="lazy" alt=""></span><span class="people-draft-person-copy"><small>${relationship}</small><h3>${text(person.name)}</h3><p>${text(person.role)}</p><span>${text((person.affiliations || [])[0] || "Research collaborator")}</span><b>View profile <span aria-hidden="true">↗</span></b></span></a>`; }).join("")}</div></div></section>
+      <section class="people-draft-section people-draft-connections"><div class="draft-shell"><div class="people-draft-heading"><div><p class="draft-section-label">02 / Connections</p><h2>Mentors &amp; co-authors</h2></div><p>People shown here have their own institutional roles. This is a record of research connections, not a lab roster.</p></div><div class="people-draft-grid">${connections.map((person) => { const relationship = person.slug === "li-ta-hsu" ? "Research mentor & co-author" : "Research co-author"; const links = profileLinks(person); return `<div class="people-draft-person-wrap"><a class="people-draft-person reveal" href="${url(person.url)}"><span class="people-draft-person-photo"><img src="${researcherPhoto(person)}" loading="lazy" alt=""></span><span class="people-draft-person-copy"><small>${relationship}</small><h3>${text(person.name)}</h3><p>${text(person.role)}</p><span>${text((person.affiliations || [])[0] || "Research collaborator")}</span><b>View profile <span aria-hidden="true">↗</span></b></span></a>${links ? `<div class="people-draft-social" aria-label="${attr(person.name)} profile links">${links}</div>` : ""}</div>`; }).join("")}</div></div></section>
     `;
   }
 
@@ -1148,13 +1161,11 @@
         <div class="portrait-card reveal"><img src="${researcherPhoto(person)}" alt="${text(person.name)}"></div>
         <article class="prose reveal">
           <p>${text(person.bio)}</p>
+          ${profileLinks(person) ? `<div class="people-profile-links" aria-label="${attr(person.name)} profile links">${profileLinks(person)}</div>` : ""}
           ${(person.affiliations || []).length ? `<h2>Affiliations</h2><ul>${person.affiliations.map((affiliation) => `<li>${text(affiliation)}</li>`).join("")}</ul>` : ""}
-          ${person.linkedin ? `<p><a class="button primary" href="${attr(person.linkedin)}">View LinkedIn profile</a></p>` : ""}
           <h2>Research interests</h2>
           <ul>${(person.interests || []).map((interest) => `<li>${text(interest)}</li>`).join("")}</ul>
           ${linkedPapers.length ? `<h2>Research record</h2><ul>${linkedPapers.map((paper) => `<li><a href="${url(paper.url)}">${text(paper.title)}</a> · ${text(paper.status || paper.type)}</li>`).join("")}</ul>` : ""}
-          ${person.orcid ? `<p><a href="${attr(person.orcid)}" target="_blank" rel="noopener noreferrer">ORCID profile</a></p>` : ""}
-          ${person.github ? `<p><a href="${attr(person.github)}" target="_blank" rel="noopener noreferrer">GitHub profile</a></p>` : ""}
         </article>
       </section>
     `;

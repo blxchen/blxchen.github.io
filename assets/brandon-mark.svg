@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Navigation coordinate mark">
+  <circle cx="24" cy="24" r="20" fill="none" stroke="#d5def3" stroke-width="1.4"/>
+  <circle cx="24" cy="24" r="11" fill="none" stroke="#d5def3" stroke-width="1.1" opacity=".65"/>
+  <path d="M24 2v44M2 24h44" stroke="#d5def3" stroke-width="1" opacity=".45"/>
+  <path d="m13 34 21-21" stroke="#e7ad80" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="34" cy="13" r="3.2" fill="#e7ad80"/>
+</svg>
