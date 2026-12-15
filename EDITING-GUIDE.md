@@ -150,7 +150,11 @@ Copy `content/templates/person.example.json` to `content/team/<slug>.json` for a
 
 Research dropdown entries come from `content/research-areas/*.json`. A new area JSON automatically creates its own page and dropdown link unless `"primary": false` marks it as a connected topic; those pages still appear in the research index. The generator checks duplicate slugs, required fields, images, dates, publication statuses, and related record slugs. Run `node tools/generate-pages.js` and resolve any named content errors before committing.
 
-Five broad directions appear in the dropdown; four earlier focused topic pages remain available in the research index.
+Six broad directions appear in the dropdown, including PNT Security & Resilience; four earlier focused topic pages remain available in the research index.
+
+## Updating the CV
+
+`content/team/brandon-chen.json` is the source for the online CV, profile, experience timeline, and research interests. Publication entries in `content/publications/` supply the online CV's publication list. The downloadable `assets/brandon-chen-cv.pdf` is a curated PDF snapshot and should be refreshed when those records change. The supplied CV included a phone number; it is intentionally omitted from the public site and PDF.
 
 ## Scientific dashboard
 

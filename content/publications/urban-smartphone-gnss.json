@@ -1,12 +1,12 @@
 {
   "slug": "urban-smartphone-gnss",
-  "year": "2026",
-  "type": "Conference peer review",
+  "year": "2027",
+  "type": "Accepted presentation; peer review pending",
   "title": "Lightweight-Learning Assisted Pseudorange Reweighting for Smartphone GNSS in Urban Canyons",
   "authors": "Brandon Ling-Xuan Chen, Derek Hoi Wah Ng, Li-Ta Hsu",
-  "venue": "Under conference peer review",
-  "abstract": "Manuscript on smartphone GNSS pseudorange reweighting for urban canyons, listed as under conference peer review in Brandon’s CV.",
-  "status": "Conference peer review",
+  "venue": "Institute of Navigation International Technical Meeting 2027",
+  "abstract": "Accepted for presentation at the Institute of Navigation International Technical Meeting 2027. The current CV states that peer review is pending; this entry does not claim a peer-reviewed paper.",
+  "status": "Accepted, ITM 2027 presentation (peer review pending)",
   "keywords": [
     "Urban GNSS",
     "Smartphone positioning",

@@ -1,0 +1,15 @@
+{
+  "slug": "starlink-direct-to-cell-orbital-reference",
+  "year": "2026",
+  "type": "Working paper",
+  "title": "Starlink Direct-to-Cell Pre-Compensation as an Orbital Differential Reference for Urban Positioning",
+  "authors": "Brandon Ling-Xuan Chen, Soham Desai",
+  "venue": "Working paper",
+  "abstract": "Working paper listed in Brandon Ling-Xuan Chen's current CV on Starlink direct-to-cell pre-compensation as a possible orbital differential reference for urban positioning.",
+  "status": "Working paper",
+  "keywords": ["LEO PNT", "Starlink", "Direct-to-cell", "Urban positioning"],
+  "profileSlugs": ["brandon-chen", "soham-desai"],
+  "areaSlugs": ["leo-pnt", "urban-gnss"],
+  "featured": false,
+  "order": 5
+}

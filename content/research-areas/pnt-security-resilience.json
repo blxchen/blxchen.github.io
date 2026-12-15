@@ -1,0 +1,21 @@
+{
+  "slug": "pnt-security-resilience",
+  "number": "06",
+  "title": "PNT Security & Resilience",
+  "dek": "Detecting spoofed or disrupted satellite signals before they can undermine a position solution.",
+  "image": "assets/spoofing-signals.svg",
+  "tags": ["Spoofing", "Signal authentication", "Interference"],
+  "body": [
+    "This direction studies GNSS and LEO spoofing detection, physical-layer signal authentication, and interference detection and mitigation.",
+    "A current working paper listed in the CV examines urban multipath as a possible spoofing detection cue for Starlink signals of opportunity. No validated detection performance is claimed here."
+  ],
+  "questions": [
+    "Can urban multipath patterns help distinguish authentic signals of opportunity from spoofed ones?",
+    "How can a receiver indicate uncertainty when interference is present?"
+  ],
+  "methods": ["Signal authentication", "Interference assessment", "Urban multipath analysis"],
+  "memberSlugs": ["brandon-chen", "li-ta-hsu"],
+  "publicationSlugs": ["urban-multipath-starlink-spoofing"],
+  "primary": true,
+  "order": 6
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "urban-multipath-starlink-spoofing",
+  "year": "2026",
+  "type": "Working paper",
+  "title": "Urban Multipath as a Spoofing Detector for Starlink Signals of Opportunity",
+  "authors": "Brandon Ling-Xuan Chen, Li-Ta Hsu",
+  "venue": "Working paper",
+  "abstract": "Working paper listed in Brandon Ling-Xuan Chen's current CV on urban multipath as a potential spoofing detection cue for Starlink signals of opportunity.",
+  "status": "Working paper",
+  "keywords": ["PNT security", "Spoofing detection", "Urban multipath", "Starlink", "Signals of opportunity"],
+  "profileSlugs": ["brandon-chen", "li-ta-hsu"],
+  "areaSlugs": ["pnt-security-resilience", "urban-gnss"],
+  "featured": true,
+  "order": 1
+}

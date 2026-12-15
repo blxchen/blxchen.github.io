@@ -388,7 +388,7 @@
   }
 
   function renderHome() {
-    const areas = (data.researchAreas || []).filter((area) => area.primary !== false).slice(0, 5);
+    const areas = (data.researchAreas || []).filter((area) => area.primary !== false).slice(0, 6);
     const papers = (data.publications || []).filter((item) => item.featured).concat((data.publications || []).filter((item) => !item.featured)).slice(0, 3);
     const projects = (data.projects || []).filter((item) => item.featured).slice(0, 2);
     const updates = [
@@ -401,10 +401,12 @@
         <img class="draft-hero-image" src="${asset("assets/kaohsiung-backdrop.webp")}" alt="Dense city beside the harbor" fetchpriority="high">
         <div class="draft-hero-wash" aria-hidden="true"></div>
         <div class="draft-hero-orbit" aria-hidden="true"><i></i><i></i><b></b></div>
+        <img class="draft-hero-city" src="${asset("assets/city-isometric.svg")}" alt="" aria-hidden="true">
+        <span class="draft-city-caption" aria-hidden="true">Urban geometry / signal paths</span>
         <div class="draft-shell draft-hero-inner">
           <p class="draft-eyebrow">Brandon Ling-Xuan Chen <span>/</span> Positioning · Navigation · Timing</p>
           <h1 id="draft-title">Finding position<br>when the world<br><em>gets in the way.</em></h1>
-          <p class="draft-hero-copy">Research in urban GNSS, low Earth orbit navigation, and reliable positioning in complex environments.</p>
+          <p class="draft-hero-copy">Research in urban GNSS, low Earth orbit navigation, and secure positioning in complex environments.</p>
           <div class="draft-actions"><a class="draft-button draft-button-solid" href="${url("research/")}">Explore research <span aria-hidden="true">↗</span></a><a class="draft-button draft-button-outline" href="${url("research/publications/")}">See publications <span aria-hidden="true">↗</span></a></div>
           <div class="draft-hero-foot"><span>Research Assistant · Hong Kong Polytechnic University</span><span>GNSS / LEO PNT / Urban navigation</span></div>
         </div>
@@ -419,7 +421,7 @@
         <div class="reveal"><h2>Navigation is a question of <em>evidence.</em></h2><p>Satellite signals become difficult to trust among tall buildings, changing atmospheres, and unfamiliar orbits. My work studies the geometry and measurements behind a position, then asks how to make that position more dependable.</p><a class="draft-text-link" href="${url("about/")}">About my work <span aria-hidden="true">↗</span></a></div>
       </div></section>
       <section class="draft-areas draft-section" id="research-areas"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">Research areas <span>02</span></p><h2>Problems I work on</h2></div><a class="draft-text-link" href="${url("research/areas/")}">All research areas <span aria-hidden="true">↗</span></a></div>
-        <div class="draft-area-grid">${areas.map((area, index) => `<a class="draft-area-card ${index === 0 ? "draft-area-feature" : ""} reveal" href="${url(area.url)}"><div class="draft-area-image"><img src="${asset(area.slug === "leo-pnt" ? "assets/urban-leo-line-of-sight.svg" : area.image)}" loading="lazy" alt=""><span class="draft-area-image-caption">${text((area.tags || [])[0] || "Navigation research")}</span></div><div class="draft-area-body"><span class="draft-area-index">Research direction / ${String(index + 1).padStart(2, "0")}</span><h3>${text(area.title)}</h3><p>${text(area.dek)}</p><div class="draft-area-methods"><span>Methods</span><strong>${text((area.methods || area.tags || []).slice(0, 2).join(" · "))}</strong></div><span class="draft-area-cta">Explore area <b aria-hidden="true">↗</b></span></div></a>`).join("")}</div>
+        <div class="draft-area-grid">${areas.map((area, index) => `<a class="draft-area-card ${index === 0 ? "draft-area-feature" : ""} ${area.slug === "pnt-security-resilience" ? "draft-area-security" : ""} reveal" href="${url(area.url)}"><div class="draft-area-image"><img src="${asset(area.slug === "leo-pnt" ? "assets/urban-leo-line-of-sight.svg" : area.image)}" loading="lazy" alt=""><span class="draft-area-image-caption">${text((area.tags || [])[0] || "Navigation research")}</span></div><div class="draft-area-body"><span class="draft-area-index">Research direction / ${String(index + 1).padStart(2, "0")}</span><h3>${text(area.title)}</h3><p>${text(area.dek)}</p><div class="draft-area-methods"><span>Methods</span><strong>${text((area.methods || area.tags || []).slice(0, 2).join(" · "))}</strong></div><span class="draft-area-cta">Explore area <b aria-hidden="true">↗</b></span></div></a>`).join("")}</div>
       </div></section>
       <div class="draft-science-topline"><div class="draft-shell"><span>03 / Interactive methods</span><span>Synthetic data · Adjustable model</span></div></div>
       ${scientificDashboard()}
@@ -1120,6 +1122,23 @@
     `;
   }
 
+  function renderPeopleDraft() {
+    const owner = resolvedTeamMember(data.team.find((person) => person.slug === "brandon-chen") || data.team[0]);
+    const connections = data.team.filter((person) => person.slug !== owner.slug).map(resolvedTeamMember);
+    const ownerPapers = publicationsFor(owner).length;
+    return `
+      <section class="people-draft-hero"><div class="draft-shell people-draft-hero-grid">
+        <div class="people-draft-hero-copy"><p class="draft-section-label">People / research network</p><h1>Research is a<br><em>shared pursuit.</em></h1><p>A personal research profile and the collaborators connected to the work. Roles and affiliations are shown individually.</p><div class="people-draft-hero-links"><a href="${url("research/publications/")}">Explore the research record <span aria-hidden="true">↗</span></a><a href="${url("contact/")}">Get in touch <span aria-hidden="true">↗</span></a></div></div>
+        <div class="people-draft-hero-art" aria-hidden="true"><img src="${asset("assets/city-isometric.svg")}" alt=""><span>Research network / Hong Kong</span></div>
+      </div></section>
+      <section class="people-draft-section"><div class="draft-shell"><div class="people-draft-heading"><div><p class="draft-section-label">01 / Profile</p><h2>Researcher</h2></div><p>Positioning, navigation, and timing across urban and low Earth orbit environments.</p></div>
+        <a class="people-draft-owner reveal" href="${url(owner.url)}"><span class="people-draft-monogram" aria-hidden="true">BC<small>GNSS / PNT</small></span><span class="people-draft-owner-copy"><small>Research Assistant / IPNL, PolyU</small><h3>${text(owner.name)}</h3><p>${text(owner.bio)}</p><span class="people-draft-tags"><i>Urban GNSS</i><i>LEO PNT</i><i>PNT security</i></span></span><span class="people-draft-owner-link">View profile <b aria-hidden="true">↗</b></span></a>
+        <div class="people-draft-record"><span>${String(ownerPapers).padStart(2, "0")} current research records</span><span>Profile details from the current CV</span></div>
+      </div></section>
+      <section class="people-draft-section people-draft-connections"><div class="draft-shell"><div class="people-draft-heading"><div><p class="draft-section-label">02 / Connections</p><h2>Mentors &amp; co-authors</h2></div><p>People shown here have their own institutional roles. This is a record of research connections, not a lab roster.</p></div><div class="people-draft-grid">${connections.map((person) => { const relationship = person.slug === "li-ta-hsu" ? "Research mentor & co-author" : "Research co-author"; return `<a class="people-draft-person reveal" href="${url(person.url)}"><span class="people-draft-person-photo"><img src="${researcherPhoto(person)}" loading="lazy" alt=""></span><span class="people-draft-person-copy"><small>${relationship}</small><h3>${text(person.name)}</h3><p>${text(person.role)}</p><span>${text((person.affiliations || [])[0] || "Research collaborator")}</span><b>View profile <span aria-hidden="true">↗</span></b></span></a>`; }).join("")}</div></div></section>
+    `;
+  }
+
   function renderPerson(person) {
     person = resolvedTeamMember(person);
     const linkedPapers = publicationsFor(person);
@@ -1150,7 +1169,9 @@
 
   function renderPublication(item) {
     const status = String(item.status || item.type || "").toLowerCase();
-    const disclosure = status.includes("accepted")
+    const disclosure = status.includes("peer review pending")
+      ? "Accepted for presentation; peer review is pending. No peer-reviewed paper is claimed."
+      : status.includes("accepted")
       ? "Accepted contribution. Check the venue record for final publication details."
       : status.includes("review") || status.includes("revision")
         ? "Manuscript under review or revision; no final publication is claimed."
@@ -2605,7 +2626,7 @@
       case "researchProfile": return renderResearchProfile();
       case "admin": return renderAdmin();
       case "timeline": return renderTimeline();
-      case "team": return renderTeam();
+      case "team": return pageKey === "people" ? renderPeopleDraft() : renderTeam();
       case "publications": return renderPublications();
       case "projects": return renderProjects();
       case "spotlight": return renderSpotlight();

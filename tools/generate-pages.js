@@ -114,8 +114,8 @@ function loadSiteData() {
   ];
   data.pages.projects = { template: "projects", title: "Projects", kicker: "Selected work", intro: "Open source experiments in navigation, GNSS, and simulation." };
   data.pages.spotlight = { template: "spotlight", title: "Spotlight", kicker: "Research notes", intro: "Updates, presentations, and project milestones." };
-  data.pages.people = { template: "team", title: "People", kicker: "Research connections", intro: "Brandon's profile and researchers connected through published work. External collaborators are identified by their own affiliations." };
-  data.pages["research/areas"].intro = "Five main directions, with connected topics retained from the earlier site.";
+  data.pages.people = { template: "team", title: "People", kicker: "Research connections", intro: "Brandon's profile, mentor, and co-authors, with known roles and affiliations shown individually." };
+  data.pages["research/areas"].intro = "Six main directions, with connected topics retained from the earlier site.";
   data.team.forEach((person) => { person.url = `people/${person.slug}/`; });
   const validRoutes = new Set(["index.html", ...Object.keys(data.pages).map((key) => key === "home" ? "index.html" : `${key}/`), ...collectionConfigs.flatMap((group) => data[group.key].map((item) => item.url)), ...data.team.map((person) => person.url)]);
   const internalLinks = [
@@ -190,7 +190,7 @@ function htmlFor(pageKey, title, base, data) {
   <link rel="stylesheet" href="${base}css/xona-motion.css">
   <link rel="stylesheet" href="${base}css/research-areas.css">
 ${pageKey === "home" ? "" : `  <link rel="stylesheet" href="${base}css/texas-editorial.css">\n`}  <link rel="stylesheet" href="${base}css/research-site.css">
-${pageKey === "home" ? `  <link rel="stylesheet" href="${base}css/home-draft.css">\n` : ""}  <meta name="description" content="${htmlEscape(description)}">
+${pageKey === "home" || pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/home-draft.css">\n` : ""}${pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/people-draft.css">\n` : ""}  <meta name="description" content="${htmlEscape(description)}">
   <meta property="og:title" content="${htmlEscape(title)} | ${htmlEscape(data.profile.name)}">
   <meta property="og:description" content="${htmlEscape(description)}">
   <meta property="og:type" content="website">

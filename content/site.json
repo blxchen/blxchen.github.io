@@ -5,14 +5,14 @@
   },
   "profile": {
     "name": "Brandon Ling-Xuan Chen",
-    "title": "Research Assistant, Hong Kong Polytechnic University",
+    "title": "Research Assistant, Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University",
     "brand": {
       "leftLogo": "assets/logo-left-placeholder.svg",
       "rightLogo": "assets/logo-right-placeholder.svg",
       "wordmark": "Brandon Chen",
       "subtitle": "Navigation research"
     },
-    "shortBio": "Independent and affiliated researcher in aerospace navigation, focused on GNSS, positioning, autonomous navigation, and intelligent transport.",
+    "shortBio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His current work and interests span urban GNSS and 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS.",
     "headshot": "assets/headshot-placeholder.svg",
     "heroImage": "assets/orbital-horizon.webp",
     "heroCredit": null,
@@ -32,12 +32,12 @@
     ],
     "stats": [
       {
-        "value": "06",
+        "value": "05",
         "label": "Research records"
       },
       {
-        "value": "03",
-        "label": "Research appointments"
+        "value": "04",
+        "label": "Research and engineering roles"
       },
       {
         "value": "02",
@@ -50,17 +50,17 @@
       {
         "label": "Current role",
         "value": "Research Assistant",
-        "note": "IPNL · Hong Kong Polytechnic University"
+        "note": "IPNL, Hong Kong Polytechnic University"
       },
       {
         "label": "Research record",
-        "value": "6 manuscripts & papers",
-        "note": "Working, in review, revision, and accepted"
+        "value": "5 current records",
+        "note": "Working papers, journal revision, and an accepted presentation"
       },
       {
         "label": "Focus",
-        "value": "GNSS + PNT",
-        "note": "Urban positioning and next generation navigation"
+        "value": "GNSS + LEO PNT",
+        "note": "Urban positioning and resilient navigation"
       }
     ],
     "tabs": [
@@ -268,23 +268,23 @@
       "template": "about",
       "title": "About Brandon Ling-Xuan Chen",
       "kicker": "About",
-      "intro": "Research Assistant at the Intelligent Positioning and Navigation Laboratory and IB student at Island School.",
+      "intro": "Research Assistant at IPNL, Hong Kong Polytechnic University, and IB student at Island School.",
       "paragraphs": [
         "I study positioning, navigation and timing at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, where I work as a Research Assistant under Professor Li-Ta Hsu.",
-        "My interests include urban GNSS, 3D mapping aided positioning, smartphone and wearable GNSS, and low Earth orbit navigation. I am also completing the International Baccalaureate Diploma Programme at Island School in Hong Kong."
+        "My current interests include urban GNSS, 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS. I am also completing the International Baccalaureate Diploma Programme at Island School in Hong Kong."
       ]
     },
     "research": {
       "template": "research",
       "title": "Research",
       "kicker": "Research",
-      "intro": "My research centres on GNSS, Positioning, Navigation and Timing, and simulation for autonomous and urban navigation."
+      "intro": "Research in GNSS, low Earth orbit PNT, urban positioning, resilient navigation, and remote sensing."
     },
     "research/areas": {
       "template": "researchAreas",
       "title": "Research Areas",
       "kicker": "Research pillars",
-      "intro": "Seven connected areas across urban positioning, satellite navigation, and remote sensing."
+      "intro": "Six main directions across urban positioning, low Earth orbit navigation, sensing, and PNT security."
     },
     "research/experience": {
       "template": "timeline",
@@ -323,7 +323,7 @@
       "template": "publications",
       "title": "Publications",
       "kicker": "Research record",
-      "intro": "Manuscripts, papers in review, and an accepted conference contribution. Each record shows its current status."
+      "intro": "Five current research records from the latest CV, with review and presentation status stated on each page."
     },
     "media": {
       "template": "collection",
@@ -350,7 +350,7 @@
       "template": "cv",
       "title": "CV",
       "kicker": "Curriculum Vitae",
-      "intro": "Education, research appointments, publications, honors and service from Brandon’s curriculum vitae."
+      "intro": "Education, research and engineering appointments, current research records, honors, and service from the latest CV."
     },
     "get-involved": {
       "template": "getInvolved",

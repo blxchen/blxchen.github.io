@@ -3,16 +3,17 @@
   "year": "2026",
   "type": "Working paper",
   "title": "Shadow-Edge Timing for Urban Positioning with Low-Earth-Orbit Satellites",
-  "authors": "Brandon Ling-Xuan Chen",
+  "authors": "Brandon Ling-Xuan Chen, Li-Ta Hsu",
   "venue": "Working paper",
-  "abstract": "Shadow-Edge Timing for Urban Positioning with Low-Earth-Orbit Satellites. Status listed in Brandon’s attached CV: Working paper.",
+  "abstract": "Working paper on shadow-edge timing for urban positioning with low Earth orbit satellites, listed in Brandon Ling-Xuan Chen's current CV.",
   "status": "Working paper",
   "keywords": [
     "Low-Earth-orbit positioning",
     "Urban positioning"
   ],
   "profileSlugs": [
-    "brandon-chen"
+    "brandon-chen",
+    "li-ta-hsu"
   ],
   "order": 4
 }

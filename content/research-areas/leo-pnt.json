@@ -1,1 +1,33 @@
-{"slug":"leo-pnt","number":"02","title":"LEO Satellite Navigation / LEO PNT","dek":"Exploring low Earth orbit signals and shadow edge timing for positioning.","image":"assets/orbital-horizon.webp","tags":["LEO","PNT","Shadow edge timing"],"body":["Low Earth orbit constellations create different geometry and timing opportunities for positioning.","The linked working paper examines shadow edge timing for urban positioning with LEO satellites; its status remains a working paper."],"questions":["What positioning information can LEO signals and shadow transitions provide?"],"methods":["Orbital geometry modelling","Timing analysis"],"memberSlugs":["brandon-chen"],"publicationSlugs":["shadow-edge-leo-positioning"],"primary":true,"order":2}
+{
+  "slug": "leo-pnt",
+  "number": "02",
+  "title": "LEO Satellite Navigation / LEO PNT",
+  "dek": "Exploring low Earth orbit signals and shadow edge timing for positioning.",
+  "image": "assets/orbital-horizon.webp",
+  "tags": [
+    "LEO",
+    "PNT",
+    "Shadow edge timing"
+  ],
+  "body": [
+    "Low Earth orbit constellations create different geometry and timing opportunities for positioning.",
+    "The current CV lists three LEO-related working papers. They are identified as working papers on their record pages."
+  ],
+  "questions": [
+    "What positioning information can LEO signals and shadow transitions provide?"
+  ],
+  "methods": [
+    "Orbital geometry modelling",
+    "Timing analysis"
+  ],
+  "memberSlugs": [
+    "brandon-chen"
+  ],
+  "publicationSlugs": [
+    "shadow-edge-leo-positioning",
+    "urban-multipath-starlink-spoofing",
+    "starlink-direct-to-cell-orbital-reference"
+  ],
+  "primary": true,
+  "order": 2
+}

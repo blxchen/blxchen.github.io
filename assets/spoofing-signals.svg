@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" role="img" aria-label="Satellite signals crossing a city with a second conflicting signal path">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="900" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#1c2851"/><stop offset="1" stop-color="#42538b"/></linearGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7e4ff" stop-opacity=".9"/><stop offset="1" stop-color="#d7e4ff" stop-opacity=".1"/></linearGradient></defs>
+  <rect width="900" height="560" fill="url(#sky)"/>
+  <g stroke="#adc4ef" stroke-opacity=".16"><path d="M0 470h900M0 505h900M0 540h900M80 560l330-220m-220 220 330-220m-220 220 330-220m-220 220 330-220m-220 220 330-220"/></g>
+  <g fill="#7187b5" fill-opacity=".19" stroke="#c6d6f4" stroke-opacity=".48" stroke-width="2"><path d="M115 464V244l103-43 106 43v220l-106 48z"/><path d="M218 201v311M324 244l-106 49-103-49M397 445V189l100-48 94 48v256l-94 46z"/><path d="M497 141v350m94-302-94 47-100-47M648 460V303l66-32 80 32v157l-80 37z"/><path d="M714 271v226m80-194-80 38-66-38"/></g>
+  <g stroke="#b7caed" stroke-opacity=".25"><path d="M115 300h209m-209 58h209m-209 58h209m73-171h194m-194 70h194m-194 70h194m57-33h146m-146 48h146"/></g>
+  <path d="M709 65C636 179 587 254 510 407" stroke="url(#beam)" stroke-width="3" stroke-dasharray="12 10"/>
+  <path d="M120 348C276 193 403 211 510 407" stroke="#e5a46f" stroke-width="4" stroke-dasharray="5 11"/>
+  <path d="M120 348C276 193 403 211 510 407" stroke="#e5a46f" stroke-opacity=".24" stroke-width="26"/>
+  <g stroke="#eec096" stroke-width="2"><circle cx="510" cy="407" r="35"/><circle cx="510" cy="407" r="68" stroke-opacity=".48"/><path d="M510 320v25m0 124v25m-87-87h25m124 0h25"/></g>
+  <circle cx="510" cy="407" r="7" fill="#f0b889"/><circle cx="120" cy="348" r="7" fill="#f0b889"/><circle cx="709" cy="65" r="6" fill="#dce8ff"/>
+  <g transform="translate(709 65) rotate(-18)" fill="#a6bde8" stroke="#d5e3ff" stroke-width="2"><path d="M-57-15h44v30h-44zM13-15h44v30H13z"/><path d="M-13-7h26v14h-26z" fill="#dde8fa"/></g>
+</svg>

@@ -29,19 +29,19 @@
   <url><loc>https://blxchen.github.io/research/areas/autonomous-navigation/</loc></url>
   <url><loc>https://blxchen.github.io/research/areas/remote-sensing/</loc></url>
   <url><loc>https://blxchen.github.io/research/areas/3d-mapping-aided-gnss/</loc></url>
+  <url><loc>https://blxchen.github.io/research/areas/pnt-security-resilience/</loc></url>
   <url><loc>https://blxchen.github.io/research/areas/ai-ml-gnss/</loc></url>
   <url><loc>https://blxchen.github.io/research/areas/smartphone-wearables-gnss/</loc></url>
   <url><loc>https://blxchen.github.io/research/areas/multipath-nlos-urban-canyons/</loc></url>
   <url><loc>https://blxchen.github.io/research/team/brandon-chen/</loc></url>
   <url><loc>https://blxchen.github.io/research/team/li-ta-hsu/</loc></url>
   <url><loc>https://blxchen.github.io/research/team/ng-derek-hoi-wah/</loc></url>
-  <url><loc>https://blxchen.github.io/research/publications/gnss-r-within-arctic-environments/</loc></url>
+  <url><loc>https://blxchen.github.io/research/team/soham-desai/</loc></url>
+  <url><loc>https://blxchen.github.io/research/publications/urban-multipath-starlink-spoofing/</loc></url>
   <url><loc>https://blxchen.github.io/research/publications/urban-smartphone-gnss/</loc></url>
   <url><loc>https://blxchen.github.io/research/publications/gnss-radio-occultation-typhoons-formosat-7-cosmic-2/</loc></url>
   <url><loc>https://blxchen.github.io/research/publications/shadow-edge-leo-positioning/</loc></url>
-  <url><loc>https://blxchen.github.io/research/publications/typhoon-radio-occultation-tasti/</loc></url>
-  <url><loc>https://blxchen.github.io/research/publications/uncertainty-aware-3dma-gnss/</loc></url>
-  <url><loc>https://blxchen.github.io/research/publications/value-of-information-smartphone-3dma/</loc></url>
+  <url><loc>https://blxchen.github.io/research/publications/starlink-direct-to-cell-orbital-reference/</loc></url>
   <url><loc>https://blxchen.github.io/projects/navlab/</loc></url>
   <url><loc>https://blxchen.github.io/projects/uavlab/</loc></url>
   <url><loc>https://blxchen.github.io/spotlight/open-source-navigation-labs/</loc></url>
@@ -53,4 +53,5 @@
   <url><loc>https://blxchen.github.io/people/brandon-chen/</loc></url>
   <url><loc>https://blxchen.github.io/people/li-ta-hsu/</loc></url>
   <url><loc>https://blxchen.github.io/people/ng-derek-hoi-wah/</loc></url>
+  <url><loc>https://blxchen.github.io/people/soham-desai/</loc></url>
 </urlset>

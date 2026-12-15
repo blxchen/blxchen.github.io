@@ -5,14 +5,14 @@ window.SITE_DATA = {
   },
   "profile": {
     "name": "Brandon Ling-Xuan Chen",
-    "title": "Research Assistant, Hong Kong Polytechnic University",
+    "title": "Research Assistant, Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University",
     "brand": {
       "leftLogo": "assets/logo-left-placeholder.svg",
       "rightLogo": "assets/logo-right-placeholder.svg",
       "wordmark": "Brandon Chen",
       "subtitle": "Navigation research"
     },
-    "shortBio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His research spans positioning, navigation and timing, urban GNSS, 3D mapping aided GNSS, smartphone and wearable positioning, and low Earth orbit navigation.",
+    "shortBio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His current work and interests span urban GNSS and 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS.",
     "headshot": "assets/headshot-placeholder.svg",
     "heroImage": "assets/orbital-horizon.webp",
     "heroCredit": null,
@@ -32,12 +32,12 @@ window.SITE_DATA = {
     ],
     "stats": [
       {
-        "value": "07",
+        "value": "05",
         "label": "Research records"
       },
       {
-        "value": "03",
-        "label": "Research appointments"
+        "value": "04",
+        "label": "Research and engineering roles"
       },
       {
         "value": "02",
@@ -50,17 +50,17 @@ window.SITE_DATA = {
       {
         "label": "Current role",
         "value": "Research Assistant",
-        "note": "IPNL · Hong Kong Polytechnic University"
+        "note": "IPNL, Hong Kong Polytechnic University"
       },
       {
         "label": "Research record",
-        "value": "6 manuscripts & papers",
-        "note": "Working, in review, revision, and accepted"
+        "value": "5 current records",
+        "note": "Working papers, journal revision, and an accepted presentation"
       },
       {
         "label": "Focus",
-        "value": "GNSS + PNT",
-        "note": "Urban positioning and next generation navigation"
+        "value": "GNSS + LEO PNT",
+        "note": "Urban positioning and resilient navigation"
       }
     ],
     "tabs": [
@@ -223,6 +223,10 @@ window.SITE_DATA = {
           "url": "research/areas/remote-sensing/"
         },
         {
+          "label": "PNT Security & Resilience",
+          "url": "research/areas/pnt-security-resilience/"
+        },
+        {
           "label": "Research profile",
           "url": "research/profile/"
         }
@@ -262,23 +266,23 @@ window.SITE_DATA = {
       "template": "about",
       "title": "About Brandon Ling-Xuan Chen",
       "kicker": "About",
-      "intro": "Research Assistant at the Intelligent Positioning and Navigation Laboratory and IB student at Island School.",
+      "intro": "Research Assistant at IPNL, Hong Kong Polytechnic University, and IB student at Island School.",
       "paragraphs": [
         "I study positioning, navigation and timing at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, where I work as a Research Assistant under Professor Li-Ta Hsu.",
-        "My interests include urban GNSS, 3D mapping aided positioning, smartphone and wearable GNSS, and low Earth orbit navigation. I am also completing the International Baccalaureate Diploma Programme at Island School in Hong Kong."
+        "My current interests include urban GNSS, 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS. I am also completing the International Baccalaureate Diploma Programme at Island School in Hong Kong."
       ]
     },
     "research": {
       "template": "research",
       "title": "Research",
       "kicker": "Research",
-      "intro": "My research centres on GNSS, Positioning, Navigation and Timing, and simulation for autonomous and urban navigation."
+      "intro": "Research in GNSS, low Earth orbit PNT, urban positioning, resilient navigation, and remote sensing."
     },
     "research/areas": {
       "template": "researchAreas",
       "title": "Research Areas",
       "kicker": "Research pillars",
-      "intro": "Five main directions, with connected topics retained from the earlier site."
+      "intro": "Six main directions, with connected topics retained from the earlier site."
     },
     "research/experience": {
       "template": "timeline",
@@ -289,22 +293,27 @@ window.SITE_DATA = {
         {
           "year": "September 2026–present",
           "title": "Research Assistant",
-          "text": "Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu."
+          "text": "Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu; work spans PNT, urban GNSS, 3DMA-GNSS, consumer GNSS, LEO signals of opportunity, and security and interference."
+        },
+        {
+          "year": "July 2026–present",
+          "title": "Intern Software Engineer",
+          "text": "Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on IMU turn detection, motion algorithms, mathematical modelling, and vision-based detection."
         },
         {
           "year": "April–September 2026",
-          "title": "Independent Researcher",
+          "title": "Independent and Affiliated Researcher",
           "text": "Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University."
         },
         {
-          "year": "April–September 2026",
-          "title": "Hardware and Software Engineer",
-          "text": "Industrial Centre, Hong Kong Polytechnic University. Mechanical and electronic engineering and CAD for the Stairio R&D project."
+          "year": "April–July 2026",
+          "title": "Intern Hardware Engineer",
+          "text": "Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on CAD, stress analysis, test validation, and electronic and mechanical components."
         },
         {
           "year": "2025–2026",
           "title": "Team Lead, Island School Typhoon Engineers",
-          "text": "MIT EWB competition; second place in Hong Kong for team and individual result."
+          "text": "MIT Engineers Without Borders competition; second place in Hong Kong for the team and individual result."
         },
         {
           "year": "2024–present",
@@ -312,14 +321,14 @@ window.SITE_DATA = {
           "text": "Self employed; tutored more than 15 students in science and mathematics."
         },
         {
-          "year": "2023–present",
+          "year": "2023–2026",
           "title": "Assistant Tennis Coach",
           "text": "Ortega Tennis Ltd."
         },
         {
           "year": "2023–present",
           "title": "Musician",
-          "text": "Freelance work with bands and as a solo musician."
+          "text": "Freelance work in bands and as a solo musician."
         }
       ]
     },
@@ -345,7 +354,7 @@ window.SITE_DATA = {
       "template": "publications",
       "title": "Publications",
       "kicker": "Research record",
-      "intro": "Manuscripts, papers in review, and an accepted conference contribution. Each record shows its current status."
+      "intro": "Five current research records from the latest CV, with review and presentation status stated on each page."
     },
     "media": {
       "template": "collection",
@@ -372,7 +381,7 @@ window.SITE_DATA = {
       "template": "cv",
       "title": "CV",
       "kicker": "Curriculum Vitae",
-      "intro": "Education, research appointments, publications, honors and service from Brandon’s curriculum vitae."
+      "intro": "Education, research and engineering appointments, current research records, honors, and service from the latest CV."
     },
     "get-involved": {
       "template": "getInvolved",
@@ -414,7 +423,7 @@ window.SITE_DATA = {
       "template": "team",
       "title": "People",
       "kicker": "Research connections",
-      "intro": "Brandon's profile and researchers connected through published work. External collaborators are identified by their own affiliations."
+      "intro": "Brandon's profile, mentor, and co-authors, with known roles and affiliations shown individually."
     }
   },
   "research": [
@@ -487,7 +496,7 @@ window.SITE_DATA = {
       ],
       "body": [
         "Dense buildings change which satellites are visible and how their signals arrive. This area studies measurement reliability before a position solution is trusted.",
-        "The current portfolio includes smartphone pseudorange reweighting and work on uncertainty in complex urban environments."
+        "Current records include smartphone pseudorange reweighting and working papers on LEO signals of opportunity and urban positioning."
       ],
       "memberSlugs": [
         "brandon-chen",
@@ -496,8 +505,8 @@ window.SITE_DATA = {
       ],
       "publicationSlugs": [
         "urban-smartphone-gnss",
-        "uncertainty-aware-3dma-gnss",
-        "value-of-information-smartphone-3dma"
+        "urban-multipath-starlink-spoofing",
+        "starlink-direct-to-cell-orbital-reference"
       ],
       "questions": [
         "How can an urban receiver identify unreliable satellite measurements?",
@@ -525,7 +534,7 @@ window.SITE_DATA = {
       ],
       "body": [
         "Low Earth orbit constellations create different geometry and timing opportunities for positioning.",
-        "The linked working paper examines shadow edge timing for urban positioning with LEO satellites; its status remains a working paper."
+        "The current CV lists three LEO-related working papers. They are identified as working papers on their record pages."
       ],
       "questions": [
         "What positioning information can LEO signals and shadow transitions provide?"
@@ -538,7 +547,9 @@ window.SITE_DATA = {
         "brandon-chen"
       ],
       "publicationSlugs": [
-        "shadow-edge-leo-positioning"
+        "shadow-edge-leo-positioning",
+        "urban-multipath-starlink-spoofing",
+        "starlink-direct-to-cell-orbital-reference"
       ],
       "primary": true,
       "order": 2,
@@ -556,8 +567,8 @@ window.SITE_DATA = {
         "Urban GNSS"
       ],
       "body": [
-        "Urban satellite positioning depends on recognizing measurements affected by obstruction, reflection, and uncertain building geometry.",
-        "The related manuscripts examine uncertainty-aware map models and information value for smartphone 3D mapping aided GNSS. Their individual review statuses are shown on each record."
+        "Urban satellite positioning depends on recognizing measurements affected by obstruction, reflection, and uncertain geometry.",
+        "Integrity monitoring is a stated research focus in the current CV. Related work in PNT security examines signal authenticity and interference; no completed integrity study is claimed here."
       ],
       "questions": [
         "How should uncertain building geometry enter a navigation solution?",
@@ -571,10 +582,7 @@ window.SITE_DATA = {
       "memberSlugs": [
         "brandon-chen"
       ],
-      "publicationSlugs": [
-        "uncertainty-aware-3dma-gnss",
-        "value-of-information-smartphone-3dma"
-      ],
+      "publicationSlugs": [],
       "primary": true,
       "order": 3,
       "url": "research/areas/navigation-integrity/"
@@ -621,11 +629,11 @@ window.SITE_DATA = {
       "tags": [
         "Radio occultation",
         "Typhoons",
-        "GNSS-R"
+        "Atmospheric sensing"
       ],
       "body": [
         "GNSS signals can serve as environmental observations as well as navigation measurements.",
-        "The selected records examine typhoon relative radio occultation sampling and a GNSS reflectometry project in Arctic environments. Their individual statuses are shown on each record."
+        "The current CV lists a journal manuscript in its second revision on typhoon-relative FORMOSAT-7/COSMIC-2 radio occultation sampling and refractivity compositing, also presented at TASTI 2026."
       ],
       "questions": [
         "How does sampling geometry affect typhoon-relative atmospheric analysis?"
@@ -638,9 +646,7 @@ window.SITE_DATA = {
         "brandon-chen"
       ],
       "publicationSlugs": [
-        "gnss-radio-occultation-typhoons-formosat-7-cosmic-2",
-        "typhoon-radio-occultation-tasti",
-        "gnss-r-within-arctic-environments"
+        "gnss-radio-occultation-typhoons-formosat-7-cosmic-2"
       ],
       "primary": true,
       "order": 5,
@@ -648,7 +654,7 @@ window.SITE_DATA = {
     },
     {
       "slug": "3d-mapping-aided-gnss",
-      "number": "06",
+      "number": "07",
       "title": "3D Mapping Aided GNSS",
       "dek": "Using building geometry and map uncertainty to inform satellite positioning.",
       "image": "assets/research-hero.webp",
@@ -658,23 +664,55 @@ window.SITE_DATA = {
         "Map uncertainty"
       ],
       "body": [
-        "Three dimensional building models can predict satellite visibility and provide evidence about direct and reflected signals.",
-        "These manuscripts study probabilistic building models and the value of additional map information for smartphone GNSS."
+        "Three-dimensional building models can predict satellite visibility and provide evidence about direct and reflected signals.",
+        "Urban GNSS and 3DMA are stated research areas in the current CV. No distinct 3DMA manuscript is listed in that CV."
       ],
       "memberSlugs": [
         "brandon-chen"
       ],
-      "publicationSlugs": [
-        "uncertainty-aware-3dma-gnss",
-        "value-of-information-smartphone-3dma"
-      ],
+      "publicationSlugs": [],
       "primary": false,
       "order": 6,
       "url": "research/areas/3d-mapping-aided-gnss/"
     },
     {
+      "slug": "pnt-security-resilience",
+      "number": "06",
+      "title": "PNT Security & Resilience",
+      "dek": "Detecting spoofed or disrupted satellite signals before they can undermine a position solution.",
+      "image": "assets/spoofing-signals.svg",
+      "tags": [
+        "Spoofing",
+        "Signal authentication",
+        "Interference"
+      ],
+      "body": [
+        "This direction studies GNSS and LEO spoofing detection, physical-layer signal authentication, and interference detection and mitigation.",
+        "A current working paper listed in the CV examines urban multipath as a possible spoofing detection cue for Starlink signals of opportunity. No validated detection performance is claimed here."
+      ],
+      "questions": [
+        "Can urban multipath patterns help distinguish authentic signals of opportunity from spoofed ones?",
+        "How can a receiver indicate uncertainty when interference is present?"
+      ],
+      "methods": [
+        "Signal authentication",
+        "Interference assessment",
+        "Urban multipath analysis"
+      ],
+      "memberSlugs": [
+        "brandon-chen",
+        "li-ta-hsu"
+      ],
+      "publicationSlugs": [
+        "urban-multipath-starlink-spoofing"
+      ],
+      "primary": true,
+      "order": 6,
+      "url": "research/areas/pnt-security-resilience/"
+    },
+    {
       "slug": "ai-ml-gnss",
-      "number": "07",
+      "number": "08",
       "title": "AI/ML GNSS",
       "dek": "Lightweight learning and uncertainty aware models for difficult GNSS measurements.",
       "image": "assets/research-hero.webp",
@@ -684,8 +722,8 @@ window.SITE_DATA = {
         "Uncertainty"
       ],
       "body": [
-        "Learning based methods can help judge noisy measurements while keeping computation suitable for practical receivers.",
-        "The current conference review manuscript investigates lightweight learning assisted pseudorange reweighting for smartphone GNSS in urban canyons."
+        "Learning-based methods can help judge noisy measurements while keeping computation suitable for practical receivers.",
+        "The current smartphone GNSS manuscript is accepted for presentation at ITM 2027; peer review is pending."
       ],
       "memberSlugs": [
         "brandon-chen",
@@ -701,7 +739,7 @@ window.SITE_DATA = {
     },
     {
       "slug": "smartphone-wearables-gnss",
-      "number": "08",
+      "number": "09",
       "title": "Smartphone and Wearables GNSS",
       "dek": "Reliable positioning using the compact antennas and measurements of everyday devices.",
       "image": "assets/terraced-fields.webp",
@@ -711,8 +749,8 @@ window.SITE_DATA = {
         "Consumer GNSS"
       ],
       "body": [
-        "Consumer devices face antenna, power, and environmental constraints that differ from survey grade instruments.",
-        "The linked manuscripts concern smartphone GNSS. Wearable GNSS is a stated research interest in the CV; no wearable specific paper is claimed here."
+        "Consumer devices face antenna, power, and environmental constraints that differ from survey-grade instruments.",
+        "The current CV lists a smartphone GNSS manuscript accepted for presentation at ITM 2027 with peer review pending. Wearable GNSS is a research area, not a separately claimed paper."
       ],
       "memberSlugs": [
         "brandon-chen",
@@ -720,8 +758,7 @@ window.SITE_DATA = {
         "li-ta-hsu"
       ],
       "publicationSlugs": [
-        "urban-smartphone-gnss",
-        "value-of-information-smartphone-3dma"
+        "urban-smartphone-gnss"
       ],
       "primary": false,
       "order": 8,
@@ -729,7 +766,7 @@ window.SITE_DATA = {
     },
     {
       "slug": "multipath-nlos-urban-canyons",
-      "number": "09",
+      "number": "10",
       "title": "Multipath/NLOS in Urban Canyons",
       "dek": "Recognizing reflected and blocked satellite signals before they distort a position fix.",
       "image": "assets/kaohsiung-backdrop.webp",
@@ -740,7 +777,7 @@ window.SITE_DATA = {
       ],
       "body": [
         "Tall buildings can obstruct line of sight and create reflected paths that bias GNSS measurements.",
-        "The selected work considers learning assisted pseudorange reweighting and probabilistic building models as ways to improve measurement reliability."
+        "Current records connect urban multipath to smartphone pseudorange reweighting and to a working paper on Starlink spoofing detection."
       ],
       "memberSlugs": [
         "brandon-chen",
@@ -749,7 +786,7 @@ window.SITE_DATA = {
       ],
       "publicationSlugs": [
         "urban-smartphone-gnss",
-        "uncertainty-aware-3dma-gnss"
+        "urban-multipath-starlink-spoofing"
       ],
       "primary": false,
       "order": 9,
@@ -760,9 +797,9 @@ window.SITE_DATA = {
     {
       "slug": "brandon-chen",
       "name": "Brandon Ling-Xuan Chen",
-      "role": "Research Assistant, Hong Kong Polytechnic University",
+      "role": "Research Assistant, Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University",
       "photo": "assets/headshot-placeholder.svg",
-      "bio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His research spans positioning, navigation and timing, urban GNSS, 3D mapping aided GNSS, smartphone and wearable positioning, and low Earth orbit navigation.",
+      "bio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His current work and interests span urban GNSS and 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS.",
       "email": "chen.brandon1213@gmail.com",
       "orcid": "https://orcid.org/0009-0007-6761-0259",
       "linkedin": "https://www.linkedin.com/in/brandon-chen-gnss/",
@@ -772,7 +809,7 @@ window.SITE_DATA = {
         "Brandon Chen"
       ],
       "affiliations": [
-        "Research Assistant, Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University",
+        "Research Assistant, Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University",
         "Student, Island School, Hong Kong",
         "Member, Institute of Navigation"
       ],
@@ -784,15 +821,15 @@ window.SITE_DATA = {
         }
       ],
       "interests": [
-        "Global Navigation Satellite Systems",
-        "Positioning, Navigation and Timing",
-        "Autonomous navigation",
-        "Intelligent transport",
-        "Urban GNSS",
-        "Multipath and NLOS",
-        "3D mapping-aided GNSS",
-        "Multi-sensor navigation",
-        "Ionospheric effects"
+        "Low Earth Orbit Positioning, Navigation and Timing",
+        "Urban GNSS and 3D mapping aided GNSS",
+        "PNT security and resilience",
+        "GNSS and LEO spoofing detection",
+        "Signals of opportunity",
+        "Smartphone and wearable GNSS",
+        "Multipath and NLOS mitigation",
+        "Integrity monitoring",
+        "Radio occultation and remote sensing"
       ],
       "similarProfileSlugs": [
         "li-ta-hsu",
@@ -802,22 +839,27 @@ window.SITE_DATA = {
         {
           "year": "September 2026–present",
           "title": "Research Assistant",
-          "text": "Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu."
+          "text": "Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu; work spans PNT, urban GNSS, 3DMA-GNSS, consumer GNSS, LEO signals of opportunity, and security and interference."
+        },
+        {
+          "year": "July 2026–present",
+          "title": "Intern Software Engineer",
+          "text": "Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on IMU turn detection, motion algorithms, mathematical modelling, and vision-based detection."
         },
         {
           "year": "April–September 2026",
-          "title": "Independent Researcher",
+          "title": "Independent and Affiliated Researcher",
           "text": "Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University."
         },
         {
-          "year": "April–September 2026",
-          "title": "Hardware and Software Engineer",
-          "text": "Industrial Centre, Hong Kong Polytechnic University. Mechanical and electronic engineering and CAD for the Stairio R&D project."
+          "year": "April–July 2026",
+          "title": "Intern Hardware Engineer",
+          "text": "Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on CAD, stress analysis, test validation, and electronic and mechanical components."
         },
         {
           "year": "2025–2026",
           "title": "Team Lead, Island School Typhoon Engineers",
-          "text": "MIT EWB competition; second place in Hong Kong for team and individual result."
+          "text": "MIT Engineers Without Borders competition; second place in Hong Kong for the team and individual result."
         },
         {
           "year": "2024–present",
@@ -825,21 +867,36 @@ window.SITE_DATA = {
           "text": "Self employed; tutored more than 15 students in science and mathematics."
         },
         {
-          "year": "2023–present",
+          "year": "2023–2026",
           "title": "Assistant Tennis Coach",
           "text": "Ortega Tennis Ltd."
         },
         {
           "year": "2023–present",
           "title": "Musician",
-          "text": "Freelance work with bands and as a solo musician."
+          "text": "Freelance work in bands and as a solo musician."
         }
       ],
       "activities": [
         {
-          "title": "Student Member",
-          "date": "April 2026-present",
+          "title": "Student member",
+          "date": "2026–present",
           "type": "Institute of Navigation"
+        },
+        {
+          "title": "Student assistant",
+          "date": "2026",
+          "type": "ICASSE"
+        },
+        {
+          "title": "Editor in Chief",
+          "date": "Current CV",
+          "type": "Island School Science Journal"
+        },
+        {
+          "title": "Founder and President",
+          "date": "Current CV",
+          "type": "Physics and Astrophysics Society, Island School"
         }
       ],
       "collaborationLocations": [
@@ -873,68 +930,47 @@ window.SITE_DATA = {
           ]
         },
         {
-          "title": "Research appointments",
+          "title": "Research and engineering appointments",
           "items": [
             {
-              "label": "Research Assistant — Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu.",
+              "label": "Research Assistant, Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu; work spans PNT, urban GNSS, 3DMA-GNSS, consumer GNSS, LEO signals of opportunity, and security and interference.",
               "note": "September 2026–present"
             },
             {
-              "label": "Independent Researcher — Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University.",
+              "label": "Intern Software Engineer, Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on IMU turn detection, motion algorithms, mathematical modelling, and vision-based detection.",
+              "note": "July 2026–present"
+            },
+            {
+              "label": "Independent and Affiliated Researcher, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University.",
               "note": "April–September 2026"
             },
             {
-              "label": "Hardware and Software Engineer — Industrial Centre, Hong Kong Polytechnic University. Mechanical and electronic engineering and CAD for the Stairio R&D project.",
-              "note": "April–September 2026"
+              "label": "Intern Hardware Engineer, Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on CAD, stress analysis, test validation, and electronic and mechanical components.",
+              "note": "April–July 2026"
             }
           ]
         },
         {
           "title": "Publications and manuscripts",
-          "items": [
-            {
-              "label": "Shadow-Edge Timing for Urban Positioning with Low-Earth-Orbit Satellites",
-              "note": "Working paper"
-            },
-            {
-              "label": "Lightweight-Learning Assisted Pseudorange Reweighting for Smartphone GNSS in Urban Canyons",
-              "note": "Conference peer review · with Derek Hoi Wah Ng and Li-Ta Hsu"
-            },
-            {
-              "label": "Altitude-Dependent Geolocation Effects on Typhoon-Relative FORMOSAT-7/COSMIC-2 Radio Occultation Sampling and Refractivity Compositing",
-              "note": "Journal revision process"
-            },
-            {
-              "label": "Altitude-Dependent Geolocation Effects on Typhoon-Relative FORMOSAT-7/COSMIC-2 Radio Occultation Sampling",
-              "note": "Accepted, TASTI 2026"
-            },
-            {
-              "label": "Uncertainty-Aware 3D-Mapping-Aided GNSS with Probabilistic Building Models",
-              "note": "Journal peer review"
-            },
-            {
-              "label": "The Value of Information in Smartphone 3D-Mapping-Aided GNSS",
-              "note": "Journal peer review"
-            }
-          ]
+          "source": "workingPapers"
         },
         {
           "title": "Other experience",
           "items": [
             {
-              "label": "Team Lead, Island School Typhoon Engineers — MIT EWB competition; second place in Hong Kong for team and individual result.",
+              "label": "Team Lead, Island School Typhoon Engineers, MIT Engineers Without Borders competition; second place in Hong Kong for the team and individual result.",
               "note": "2025–2026"
             },
             {
-              "label": "STEM Tutor — Self employed; tutored more than 15 students in science and mathematics.",
+              "label": "STEM Tutor, Self employed; tutored more than 15 students in science and mathematics.",
               "note": "2024–present"
             },
             {
-              "label": "Assistant Tennis Coach — Ortega Tennis Ltd.",
-              "note": "2023–present"
+              "label": "Assistant Tennis Coach, Ortega Tennis Ltd.",
+              "note": "2023–2026"
             },
             {
-              "label": "Musician — Freelance work with bands and as a solo musician.",
+              "label": "Musician, Freelance work in bands and as a solo musician.",
               "note": "2023–present"
             }
           ]
@@ -943,16 +979,27 @@ window.SITE_DATA = {
           "title": "Honors",
           "items": [
             {
-              "label": "Second place in Hong Kong, individual (90.32%) — MIT EWB"
+              "label": "Second place in Hong Kong, individual (90.32%), MIT Engineers Without Borders"
             },
             {
-              "label": "Second place in Hong Kong, team — MIT EWB"
+              "label": "Second place in Hong Kong, team, MIT Engineers Without Borders"
             },
             {
-              "label": "Certificate of Science Commendation — Island School"
+              "label": "Certificate of Science Commendation, Island School"
             },
             {
-              "label": "Spirit Award for Dedication to Extracurricular Activities — Island School"
+              "label": "Spirit Award for Dedication to Extracurricular Activities, Island School"
+            },
+            {
+              "label": "Acceptance as an author, ION International Technical Meeting 2027",
+              "note": "Presentation accepted; peer review pending"
+            },
+            {
+              "label": "Presentation at TASTI 2026, Taiwan Space Agency"
+            },
+            {
+              "label": "Level 3, Fobisia Code Breaking Challenge",
+              "note": "One of 200 selected from 200,000 in Asia, per CV"
             }
           ]
         },
@@ -964,19 +1011,22 @@ window.SITE_DATA = {
               "note": "2026–present"
             },
             {
-              "label": "Student Assistant, ICASSE 2026"
+              "label": "Student assistant, ICASSE 2026"
             },
             {
               "label": "Editor in Chief, Island School Science Journal"
             },
             {
-              "label": "STEM Committee Member and Head of Charity, Island School"
+              "label": "STEM Committee Member and House Head of Charity, Island School"
             },
             {
               "label": "Founder and President, Physics and Astrophysics Society, Island School"
             },
             {
-              "label": "Teaching Assistant, Space Science; syllabus support, Mathematics MYP and IGCSE"
+              "label": "Teaching Assistant, Space Science, Island School Physics Department"
+            },
+            {
+              "label": "Syllabus support, Mathematics MYP and IGCSE, Island School Mathematics Department"
             }
           ]
         }
@@ -992,7 +1042,6 @@ window.SITE_DATA = {
       "photoSource": "https://ipnl.io/en/people/li-ta-hsu/",
       "bio": "Li-Ta Hsu is an Associate Professor in the Department of Aeronautical and Aviation Engineering at The Hong Kong Polytechnic University. His research covers urban GNSS, autonomous navigation, signal processing, visual positioning, and LiDAR SLAM.",
       "email": "lt.hsu@polyu.edu.hk",
-      "phone": "(+852) 3400 8061",
       "orcid": "https://orcid.org/0000-0002-0352-741X",
       "scholarUrl": "",
       "scopusUrl": "https://www.scopus.com/authid/detail.uri?authorId=35219760300",
@@ -1588,42 +1637,62 @@ window.SITE_DATA = {
       ],
       "order": 3,
       "url": "people/ng-derek-hoi-wah/"
+    },
+    {
+      "slug": "soham-desai",
+      "name": "Soham Desai",
+      "role": "Research co-author",
+      "photo": "assets/soham-desai-placeholder.svg",
+      "bio": "Soham Desai is listed in Brandon Ling-Xuan Chen's current CV as a co-author of the working paper on Starlink direct-to-cell pre-compensation and urban positioning. No institutional affiliation is stated in that CV.",
+      "publicationNames": [
+        "Soham Desai"
+      ],
+      "interests": [
+        "Low Earth orbit PNT",
+        "Urban positioning"
+      ],
+      "order": 4,
+      "url": "people/soham-desai/"
     }
   ],
   "publications": [
     {
-      "slug": "gnss-r-within-arctic-environments",
+      "slug": "urban-multipath-starlink-spoofing",
       "year": "2026",
       "type": "Working paper",
-      "title": "GNSS-R Within Arctic Environments",
-      "authors": "Brandon Ling-Xuan Chen",
-      "venue": "Working project — title to be updated upon publication",
-      "abstract": "An ongoing project using TRITON (FORMOSAT-7R) data for Arctic data processing, GNSS reflectometry through Python, and self-taught mathematical modelling for data analysis and processing.",
-      "status": "In progress since June 2026",
+      "title": "Urban Multipath as a Spoofing Detector for Starlink Signals of Opportunity",
+      "authors": "Brandon Ling-Xuan Chen, Li-Ta Hsu",
+      "venue": "Working paper",
+      "abstract": "Working paper listed in Brandon Ling-Xuan Chen's current CV on urban multipath as a potential spoofing detection cue for Starlink signals of opportunity.",
+      "status": "Working paper",
       "keywords": [
-        "GNSS reflectometry",
-        "Arctic environments",
-        "TRITON",
-        "FORMOSAT-7R",
-        "Python",
-        "Mathematical modelling",
-        "Data processing"
+        "PNT security",
+        "Spoofing detection",
+        "Urban multipath",
+        "Starlink",
+        "Signals of opportunity"
       ],
       "profileSlugs": [
-        "brandon-chen"
+        "brandon-chen",
+        "li-ta-hsu"
       ],
+      "areaSlugs": [
+        "pnt-security-resilience",
+        "urban-gnss"
+      ],
+      "featured": true,
       "order": 1,
-      "url": "research/publications/gnss-r-within-arctic-environments/"
+      "url": "research/publications/urban-multipath-starlink-spoofing/"
     },
     {
       "slug": "urban-smartphone-gnss",
-      "year": "2026",
-      "type": "Conference peer review",
+      "year": "2027",
+      "type": "Accepted presentation; peer review pending",
       "title": "Lightweight-Learning Assisted Pseudorange Reweighting for Smartphone GNSS in Urban Canyons",
       "authors": "Brandon Ling-Xuan Chen, Derek Hoi Wah Ng, Li-Ta Hsu",
-      "venue": "Under conference peer review",
-      "abstract": "Manuscript on smartphone GNSS pseudorange reweighting for urban canyons, listed as under conference peer review in Brandon’s CV.",
-      "status": "Conference peer review",
+      "venue": "Institute of Navigation International Technical Meeting 2027",
+      "abstract": "Accepted for presentation at the Institute of Navigation International Technical Meeting 2027. The current CV states that peer review is pending; this entry does not claim a peer-reviewed paper.",
+      "status": "Accepted, ITM 2027 presentation (peer review pending)",
       "keywords": [
         "Urban GNSS",
         "Smartphone positioning",
@@ -1645,8 +1714,8 @@ window.SITE_DATA = {
       "type": "Journal revision",
       "title": "Altitude-Dependent Geolocation Effects on Typhoon-Relative FORMOSAT-7/COSMIC-2 Radio Occultation Sampling and Refractivity Compositing",
       "authors": "Brandon Ling-Xuan Chen",
-      "venue": "In journal revision process",
-      "abstract": "Manuscript on altitude-dependent geolocation effects in typhoon-relative FORMOSAT-7/COSMIC-2 radio occultation sampling and refractivity compositing, listed as in journal revision in Brandon’s CV.",
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing, revision 2; presented at TASTI 2026",
+      "abstract": "Manuscript on altitude-dependent geolocation effects in typhoon-relative FORMOSAT-7/COSMIC-2 radio occultation sampling and refractivity compositing. The current CV lists revision 2 at IEEE Transactions on Geoscience and Remote Sensing and a TASTI 2026 presentation.",
       "status": "Journal revision process",
       "keywords": [
         "GNSS radio occultation",
@@ -1666,76 +1735,47 @@ window.SITE_DATA = {
       "year": "2026",
       "type": "Working paper",
       "title": "Shadow-Edge Timing for Urban Positioning with Low-Earth-Orbit Satellites",
-      "authors": "Brandon Ling-Xuan Chen",
+      "authors": "Brandon Ling-Xuan Chen, Li-Ta Hsu",
       "venue": "Working paper",
-      "abstract": "Shadow-Edge Timing for Urban Positioning with Low-Earth-Orbit Satellites. Status listed in Brandon’s attached CV: Working paper.",
+      "abstract": "Working paper on shadow-edge timing for urban positioning with low Earth orbit satellites, listed in Brandon Ling-Xuan Chen's current CV.",
       "status": "Working paper",
       "keywords": [
         "Low-Earth-orbit positioning",
         "Urban positioning"
       ],
       "profileSlugs": [
-        "brandon-chen"
+        "brandon-chen",
+        "li-ta-hsu"
       ],
       "order": 4,
       "url": "research/publications/shadow-edge-leo-positioning/"
     },
     {
-      "slug": "typhoon-radio-occultation-tasti",
+      "slug": "starlink-direct-to-cell-orbital-reference",
       "year": "2026",
-      "type": "Accepted conference paper",
-      "title": "Altitude-Dependent Geolocation Effects on Typhoon-Relative FORMOSAT-7/COSMIC-2 Radio Occultation Sampling",
-      "authors": "Brandon Ling-Xuan Chen",
-      "venue": "Accepted, TASTI 2026",
-      "abstract": "Altitude-Dependent Geolocation Effects on Typhoon-Relative FORMOSAT-7/COSMIC-2 Radio Occultation Sampling. Status listed in Brandon’s attached CV: Accepted, TASTI 2026.",
-      "status": "Accepted, TASTI 2026",
+      "type": "Working paper",
+      "title": "Starlink Direct-to-Cell Pre-Compensation as an Orbital Differential Reference for Urban Positioning",
+      "authors": "Brandon Ling-Xuan Chen, Soham Desai",
+      "venue": "Working paper",
+      "abstract": "Working paper listed in Brandon Ling-Xuan Chen's current CV on Starlink direct-to-cell pre-compensation as a possible orbital differential reference for urban positioning.",
+      "status": "Working paper",
       "keywords": [
-        "Radio occultation",
-        "Typhoons"
+        "LEO PNT",
+        "Starlink",
+        "Direct-to-cell",
+        "Urban positioning"
       ],
       "profileSlugs": [
-        "brandon-chen"
+        "brandon-chen",
+        "soham-desai"
       ],
+      "areaSlugs": [
+        "leo-pnt",
+        "urban-gnss"
+      ],
+      "featured": false,
       "order": 5,
-      "url": "research/publications/typhoon-radio-occultation-tasti/"
-    },
-    {
-      "slug": "uncertainty-aware-3dma-gnss",
-      "year": "2026",
-      "type": "Journal peer review",
-      "title": "Uncertainty-Aware 3D-Mapping-Aided GNSS with Probabilistic Building Models",
-      "authors": "Brandon Ling-Xuan Chen",
-      "venue": "Under journal peer review",
-      "abstract": "Uncertainty-Aware 3D-Mapping-Aided GNSS with Probabilistic Building Models. Status listed in Brandon’s attached CV: Under journal peer review.",
-      "status": "Under journal peer review",
-      "keywords": [
-        "3D mapping-aided GNSS",
-        "Probabilistic building models"
-      ],
-      "profileSlugs": [
-        "brandon-chen"
-      ],
-      "order": 6,
-      "url": "research/publications/uncertainty-aware-3dma-gnss/"
-    },
-    {
-      "slug": "value-of-information-smartphone-3dma",
-      "year": "2026",
-      "type": "Journal peer review",
-      "title": "The Value of Information in Smartphone 3D-Mapping-Aided GNSS",
-      "authors": "Brandon Ling-Xuan Chen",
-      "venue": "Under journal peer review",
-      "abstract": "The Value of Information in Smartphone 3D-Mapping-Aided GNSS. Status listed in Brandon’s attached CV: Under journal peer review.",
-      "status": "Under journal peer review",
-      "keywords": [
-        "Smartphone GNSS",
-        "3D mapping-aided GNSS"
-      ],
-      "profileSlugs": [
-        "brandon-chen"
-      ],
-      "order": 7,
-      "url": "research/publications/value-of-information-smartphone-3dma/"
+      "url": "research/publications/starlink-direct-to-cell-orbital-reference/"
     }
   ],
   "projects": [

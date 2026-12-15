@@ -1,1 +1,31 @@
-{"slug":"remote-sensing","number":"05","title":"Atmospheric GNSS Sensing","dek":"Using GNSS radio occultation and reflectometry to observe the atmosphere and Earth.","image":"assets/earth-globe.webp","tags":["Radio occultation","Typhoons","GNSS-R"],"body":["GNSS signals can serve as environmental observations as well as navigation measurements.","The selected records examine typhoon relative radio occultation sampling and a GNSS reflectometry project in Arctic environments. Their individual statuses are shown on each record."],"questions":["How does sampling geometry affect typhoon-relative atmospheric analysis?"],"methods":["GNSS radio occultation analysis","GNSS reflectometry processing"],"memberSlugs":["brandon-chen"],"publicationSlugs":["gnss-radio-occultation-typhoons-formosat-7-cosmic-2","typhoon-radio-occultation-tasti","gnss-r-within-arctic-environments"],"primary":true,"order":5}
+{
+  "slug": "remote-sensing",
+  "number": "05",
+  "title": "Atmospheric GNSS Sensing",
+  "dek": "Using GNSS radio occultation and reflectometry to observe the atmosphere and Earth.",
+  "image": "assets/earth-globe.webp",
+  "tags": [
+    "Radio occultation",
+    "Typhoons",
+    "Atmospheric sensing"
+  ],
+  "body": [
+    "GNSS signals can serve as environmental observations as well as navigation measurements.",
+    "The current CV lists a journal manuscript in its second revision on typhoon-relative FORMOSAT-7/COSMIC-2 radio occultation sampling and refractivity compositing, also presented at TASTI 2026."
+  ],
+  "questions": [
+    "How does sampling geometry affect typhoon-relative atmospheric analysis?"
+  ],
+  "methods": [
+    "GNSS radio occultation analysis",
+    "GNSS reflectometry processing"
+  ],
+  "memberSlugs": [
+    "brandon-chen"
+  ],
+  "publicationSlugs": [
+    "gnss-radio-occultation-typhoons-formosat-7-cosmic-2"
+  ],
+  "primary": true,
+  "order": 5
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 620" fill="none" role="img" aria-label="Isometric city model with satellite navigation paths">
+  <defs>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8c8ef" stop-opacity=".58"/><stop offset="1" stop-color="#667db8" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7d9ad1" stop-opacity=".3"/><stop offset="1" stop-color="#5269ac" stop-opacity=".05"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9e8fa" stop-opacity=".03"/><stop offset=".55" stop-color="#e2b98b" stop-opacity=".75"/><stop offset="1" stop-color="#e2b98b" stop-opacity=".08"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4"/></filter>
+    <g id="building" stroke="#b9cdf1" stroke-width="1.15" stroke-linejoin="round">
+      <path d="M0 36 54 8l56 28-54 29z" fill="url(#roof)"/>
+      <path d="M0 36 56 65v104L0 140z" fill="url(#wall)"/>
+      <path d="M56 65 110 36v104l-54 29z" fill="#5979b2" fill-opacity=".18"/>
+      <path d="m0 61 56 29 54-29M0 88l56 29 54-29M0 114l56 29 54-29M18 45v103m19-93v103m37-102v103m18-113v103" opacity=".28"/>
+    </g>
+  </defs>
+  <g stroke="#d5e1fa" stroke-opacity=".14" stroke-width="1">
+    <path d="M0 403 415 196 820 403 409 614 0 403Z"/>
+    <path d="M79 442 490 235M159 484 570 277M239 525 650 319M319 567 730 361M79 364l405 211M159 321l405 211M239 280l405 211M319 239l405 211"/>
+  </g>
+  <path d="M29 404 416 214 798 404 409 598Z" fill="#1b2a58" fill-opacity=".13" stroke="#a5bce8" stroke-opacity=".35" stroke-width="2"/>
+  <g opacity=".82">
+    <use href="#building" x="91" y="315" transform="translate(0 35) scale(.72)"/>
+    <use href="#building" x="194" y="244" transform="translate(45 50) scale(.9)"/>
+    <use href="#building" x="289" y="166" transform="translate(95 26) scale(1.07)"/>
+    <use href="#building" x="398" y="218" transform="translate(125 55) scale(.87)"/>
+    <use href="#building" x="119" y="379" transform="translate(10 30) scale(.76)"/>
+    <use href="#building" x="280" y="339" transform="translate(80 28) scale(.91)"/>
+    <use href="#building" x="407" y="350" transform="translate(145 20) scale(.83)"/>
+    <use href="#building" x="505" y="300" transform="translate(188 31) scale(.72)"/>
+  </g>
+  <g stroke="#e6c59f" stroke-linecap="round">
+    <path d="M592 30Q527 170 416 336" stroke-width="2" stroke-dasharray="8 8" opacity=".85"/>
+    <path d="M592 30Q527 170 416 336" stroke-width="10" opacity=".16" filter="url(#glow)"/>
+    <path d="M680 98Q535 180 341 431" stroke-width="1.5" stroke-dasharray="4 10" opacity=".55"/>
+  </g>
+  <g fill="#e6c59f" stroke="#fff5e8" stroke-width="2"><circle cx="592" cy="30" r="6"/><circle cx="416" cy="336" r="6"/><circle cx="341" cy="431" r="4"/></g>
+  <path d="M416 336m-31 0a31 31 0 1 0 62 0a31 31 0 1 0-62 0M416 336m-61 0a61 61 0 1 0 122 0a61 61 0 1 0-122 0" stroke="#e6c59f" stroke-opacity=".42"/>
+  <path d="M67 543h140m-140 0v-15m140 15v-15M641 517h109m-109 0v-15m109 15v-15" stroke="#b4c8eb" stroke-opacity=".4"/>
+</svg>

@@ -1,1 +1,26 @@
-{"slug":"ai-ml-gnss","number":"07","title":"AI/ML GNSS","dek":"Lightweight learning and uncertainty aware models for difficult GNSS measurements.","image":"assets/research-hero.webp","tags":["Machine learning","Pseudorange","Uncertainty"],"body":["Learning based methods can help judge noisy measurements while keeping computation suitable for practical receivers.","The current conference review manuscript investigates lightweight learning assisted pseudorange reweighting for smartphone GNSS in urban canyons."],"memberSlugs":["brandon-chen","ng-derek-hoi-wah","li-ta-hsu"],"publicationSlugs":["urban-smartphone-gnss"],"primary":false,"order":7}
+{
+  "slug": "ai-ml-gnss",
+  "number": "08",
+  "title": "AI/ML GNSS",
+  "dek": "Lightweight learning and uncertainty aware models for difficult GNSS measurements.",
+  "image": "assets/research-hero.webp",
+  "tags": [
+    "Machine learning",
+    "Pseudorange",
+    "Uncertainty"
+  ],
+  "body": [
+    "Learning-based methods can help judge noisy measurements while keeping computation suitable for practical receivers.",
+    "The current smartphone GNSS manuscript is accepted for presentation at ITM 2027; peer review is pending."
+  ],
+  "memberSlugs": [
+    "brandon-chen",
+    "ng-derek-hoi-wah",
+    "li-ta-hsu"
+  ],
+  "publicationSlugs": [
+    "urban-smartphone-gnss"
+  ],
+  "primary": false,
+  "order": 7
+}

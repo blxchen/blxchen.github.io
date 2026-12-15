@@ -1,9 +1,9 @@
 {
   "slug": "brandon-chen",
   "name": "Brandon Ling-Xuan Chen",
-  "role": "Research Assistant, Hong Kong Polytechnic University",
+  "role": "Research Assistant, Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University",
   "photo": "assets/headshot-placeholder.svg",
-  "bio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His research spans positioning, navigation and timing, urban GNSS, 3D mapping aided GNSS, smartphone and wearable positioning, and low Earth orbit navigation.",
+  "bio": "Brandon Ling-Xuan Chen is a Research Assistant at the Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University, and an International Baccalaureate student at Island School. His current work and interests span urban GNSS and 3D mapping aided positioning, low Earth orbit PNT, PNT security and resilience, and smartphone and wearable GNSS.",
   "email": "chen.brandon1213@gmail.com",
   "orcid": "https://orcid.org/0009-0007-6761-0259",
   "linkedin": "https://www.linkedin.com/in/brandon-chen-gnss/",
@@ -13,7 +13,7 @@
     "Brandon Chen"
   ],
   "affiliations": [
-    "Research Assistant, Intelligent Positioning and Navigation Laboratory, Hong Kong Polytechnic University",
+    "Research Assistant, Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University",
     "Student, Island School, Hong Kong",
     "Member, Institute of Navigation"
   ],
@@ -25,15 +25,15 @@
     }
   ],
   "interests": [
-    "Global Navigation Satellite Systems",
-    "Positioning, Navigation and Timing",
-    "Autonomous navigation",
-    "Intelligent transport",
-    "Urban GNSS",
-    "Multipath and NLOS",
-    "3D mapping-aided GNSS",
-    "Multi-sensor navigation",
-    "Ionospheric effects"
+    "Low Earth Orbit Positioning, Navigation and Timing",
+    "Urban GNSS and 3D mapping aided GNSS",
+    "PNT security and resilience",
+    "GNSS and LEO spoofing detection",
+    "Signals of opportunity",
+    "Smartphone and wearable GNSS",
+    "Multipath and NLOS mitigation",
+    "Integrity monitoring",
+    "Radio occultation and remote sensing"
   ],
   "similarProfileSlugs": [
     "li-ta-hsu",
@@ -43,22 +43,27 @@
     {
       "year": "September 2026–present",
       "title": "Research Assistant",
-      "text": "Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu."
+      "text": "Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu; work spans PNT, urban GNSS, 3DMA-GNSS, consumer GNSS, LEO signals of opportunity, and security and interference."
+    },
+    {
+      "year": "July 2026–present",
+      "title": "Intern Software Engineer",
+      "text": "Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on IMU turn detection, motion algorithms, mathematical modelling, and vision-based detection."
     },
     {
       "year": "April–September 2026",
-      "title": "Independent Researcher",
+      "title": "Independent and Affiliated Researcher",
       "text": "Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University."
     },
     {
-      "year": "April–September 2026",
-      "title": "Hardware and Software Engineer",
-      "text": "Industrial Centre, Hong Kong Polytechnic University. Mechanical and electronic engineering and CAD for the Stairio R&D project."
+      "year": "April–July 2026",
+      "title": "Intern Hardware Engineer",
+      "text": "Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on CAD, stress analysis, test validation, and electronic and mechanical components."
     },
     {
       "year": "2025–2026",
       "title": "Team Lead, Island School Typhoon Engineers",
-      "text": "MIT EWB competition; second place in Hong Kong for team and individual result."
+      "text": "MIT Engineers Without Borders competition; second place in Hong Kong for the team and individual result."
     },
     {
       "year": "2024–present",
@@ -66,21 +71,36 @@
       "text": "Self employed; tutored more than 15 students in science and mathematics."
     },
     {
-      "year": "2023–present",
+      "year": "2023–2026",
       "title": "Assistant Tennis Coach",
       "text": "Ortega Tennis Ltd."
     },
     {
       "year": "2023–present",
       "title": "Musician",
-      "text": "Freelance work with bands and as a solo musician."
+      "text": "Freelance work in bands and as a solo musician."
     }
   ],
   "activities": [
     {
-      "title": "Student Member",
-      "date": "April 2026-present",
+      "title": "Student member",
+      "date": "2026–present",
       "type": "Institute of Navigation"
+    },
+    {
+      "title": "Student assistant",
+      "date": "2026",
+      "type": "ICASSE"
+    },
+    {
+      "title": "Editor in Chief",
+      "date": "Current CV",
+      "type": "Island School Science Journal"
+    },
+    {
+      "title": "Founder and President",
+      "date": "Current CV",
+      "type": "Physics and Astrophysics Society, Island School"
     }
   ],
   "collaborationLocations": [
@@ -114,68 +134,47 @@
       ]
     },
     {
-      "title": "Research appointments",
+      "title": "Research and engineering appointments",
       "items": [
         {
-          "label": "Research Assistant — Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu.",
+          "label": "Research Assistant, Intelligent Positioning and Navigation Laboratory, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University. Supervised by Professor Li-Ta Hsu; work spans PNT, urban GNSS, 3DMA-GNSS, consumer GNSS, LEO signals of opportunity, and security and interference.",
           "note": "September 2026–present"
         },
         {
-          "label": "Independent Researcher — Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University.",
+          "label": "Intern Software Engineer, Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on IMU turn detection, motion algorithms, mathematical modelling, and vision-based detection.",
+          "note": "July 2026–present"
+        },
+        {
+          "label": "Independent and Affiliated Researcher, Department of Aeronautical and Aviation Engineering, Hong Kong Polytechnic University.",
           "note": "April–September 2026"
         },
         {
-          "label": "Hardware and Software Engineer — Industrial Centre, Hong Kong Polytechnic University. Mechanical and electronic engineering and CAD for the Stairio R&D project.",
-          "note": "April–September 2026"
+          "label": "Intern Hardware Engineer, Industrial Centre, Hong Kong Polytechnic University. Stairio R&D work on CAD, stress analysis, test validation, and electronic and mechanical components.",
+          "note": "April–July 2026"
         }
       ]
     },
     {
       "title": "Publications and manuscripts",
-      "items": [
-        {
-          "label": "Shadow-Edge Timing for Urban Positioning with Low-Earth-Orbit Satellites",
-          "note": "Working paper"
-        },
-        {
-          "label": "Lightweight-Learning Assisted Pseudorange Reweighting for Smartphone GNSS in Urban Canyons",
-          "note": "Conference peer review · with Derek Hoi Wah Ng and Li-Ta Hsu"
-        },
-        {
-          "label": "Altitude-Dependent Geolocation Effects on Typhoon-Relative FORMOSAT-7/COSMIC-2 Radio Occultation Sampling and Refractivity Compositing",
-          "note": "Journal revision process"
-        },
-        {
-          "label": "Altitude-Dependent Geolocation Effects on Typhoon-Relative FORMOSAT-7/COSMIC-2 Radio Occultation Sampling",
-          "note": "Accepted, TASTI 2026"
-        },
-        {
-          "label": "Uncertainty-Aware 3D-Mapping-Aided GNSS with Probabilistic Building Models",
-          "note": "Journal peer review"
-        },
-        {
-          "label": "The Value of Information in Smartphone 3D-Mapping-Aided GNSS",
-          "note": "Journal peer review"
-        }
-      ]
+      "source": "workingPapers"
     },
     {
       "title": "Other experience",
       "items": [
         {
-          "label": "Team Lead, Island School Typhoon Engineers — MIT EWB competition; second place in Hong Kong for team and individual result.",
+          "label": "Team Lead, Island School Typhoon Engineers, MIT Engineers Without Borders competition; second place in Hong Kong for the team and individual result.",
           "note": "2025–2026"
         },
         {
-          "label": "STEM Tutor — Self employed; tutored more than 15 students in science and mathematics.",
+          "label": "STEM Tutor, Self employed; tutored more than 15 students in science and mathematics.",
           "note": "2024–present"
         },
         {
-          "label": "Assistant Tennis Coach — Ortega Tennis Ltd.",
-          "note": "2023–present"
+          "label": "Assistant Tennis Coach, Ortega Tennis Ltd.",
+          "note": "2023–2026"
         },
         {
-          "label": "Musician — Freelance work with bands and as a solo musician.",
+          "label": "Musician, Freelance work in bands and as a solo musician.",
           "note": "2023–present"
         }
       ]
@@ -184,16 +183,27 @@
       "title": "Honors",
       "items": [
         {
-          "label": "Second place in Hong Kong, individual (90.32%) — MIT EWB"
+          "label": "Second place in Hong Kong, individual (90.32%), MIT Engineers Without Borders"
         },
         {
-          "label": "Second place in Hong Kong, team — MIT EWB"
+          "label": "Second place in Hong Kong, team, MIT Engineers Without Borders"
         },
         {
-          "label": "Certificate of Science Commendation — Island School"
+          "label": "Certificate of Science Commendation, Island School"
         },
         {
-          "label": "Spirit Award for Dedication to Extracurricular Activities — Island School"
+          "label": "Spirit Award for Dedication to Extracurricular Activities, Island School"
+        },
+        {
+          "label": "Acceptance as an author, ION International Technical Meeting 2027",
+          "note": "Presentation accepted; peer review pending"
+        },
+        {
+          "label": "Presentation at TASTI 2026, Taiwan Space Agency"
+        },
+        {
+          "label": "Level 3, Fobisia Code Breaking Challenge",
+          "note": "One of 200 selected from 200,000 in Asia, per CV"
         }
       ]
     },
@@ -205,19 +215,22 @@
           "note": "2026–present"
         },
         {
-          "label": "Student Assistant, ICASSE 2026"
+          "label": "Student assistant, ICASSE 2026"
         },
         {
           "label": "Editor in Chief, Island School Science Journal"
         },
         {
-          "label": "STEM Committee Member and Head of Charity, Island School"
+          "label": "STEM Committee Member and House Head of Charity, Island School"
         },
         {
           "label": "Founder and President, Physics and Astrophysics Society, Island School"
         },
         {
-          "label": "Teaching Assistant, Space Science; syllabus support, Mathematics MYP and IGCSE"
+          "label": "Teaching Assistant, Space Science, Island School Physics Department"
+        },
+        {
+          "label": "Syllabus support, Mathematics MYP and IGCSE, Island School Mathematics Department"
         }
       ]
     }
