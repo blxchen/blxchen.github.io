@@ -238,8 +238,11 @@
   }
 
   function collectionCard(item, type) {
+    const fallbackImages = { news: "assets/kaohsiung-backdrop.webp", media: "assets/orbital-horizon.webp", blog: "assets/research-hero.webp" };
+    const image = item.image || fallbackImages[type];
     return `
       <a class="collection-card reveal" href="${url(item.url)}">
+        ${image ? `<span class="collection-card-image"><img src="${asset(image)}" loading="lazy" alt=""></span>` : ""}
         <span>${item.date || item.year || type}</span>
         <h2>${text(item.title)}</h2>
         <p>${text(item.dek || item.abstract)}</p>
@@ -540,7 +543,7 @@
       <section class="page-hero">${sectionHeader(page.kicker, page.title, page.intro)}</section>
       ${homeResearchAreas()}
       <section class="band">
-        <div class="card-grid">${data.research.map(researchCard).join("")}</div>
+        <div class="card-grid">${data.research.map((item) => researchCard(item, true)).join("")}</div>
       </section>
       <section class="band quick-links">
         <a href="${url("research/experience/")}">Experience</a>
@@ -1434,6 +1437,7 @@
     const bodyText = item.body ? text(item.body) : [text(item.dek)];
     return `
       <section class="page-hero">${backLink(backPath, `Back to ${type}`)}${sectionHeader(type, item.title, item.dek)}</section>
+      ${item.image ? `<div class="editorial-entry-image"><img src="${asset(item.image)}" alt=""></div>` : ""}
       <section class="article-layout">
         <aside class="side-index reveal"><span>${item.date || ""}</span><a href="${url(backPath)}">Back to list</a></aside>
         <article class="prose reveal">${bodyText.map((paragraph) => `<p>${paragraph}</p>`).join("")}${item.sourceUrl ? `<p><a href="${attr(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${text(item.sourceLabel || "Open original source")} ↗</a></p>` : ""}</article>

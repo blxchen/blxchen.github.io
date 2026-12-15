@@ -178,6 +178,7 @@ function htmlFor(pageKey, title, base, data) {
   const detail = collectionConfigs.flatMap((group) => data[group.key] || []).find((item) => item.url?.replace(/\/$/, "") === pageKey) || data.team.find((person) => `people/${person.slug}` === pageKey);
   const description = detail?.dek || detail?.abstract || detail?.bio || data.pages[pageKey]?.intro || data.profile.shortBio;
   const canonical = `https://blxchen.github.io/${pageKey === "home" ? "" : `${pageKey}/`}`;
+  const editorialPage = pageKey !== "home" && pageKey !== "spotlight" && !pageKey.startsWith("spotlight/");
   return `<!doctype html>
 <html lang="en-US">
 <head>
@@ -189,9 +190,10 @@ function htmlFor(pageKey, title, base, data) {
   <link rel="stylesheet" href="${base}css/xona.css">
   <link rel="stylesheet" href="${base}css/xona-motion.css">
   <link rel="stylesheet" href="${base}css/research-areas.css">
-${pageKey === "home" ? "" : `  <link rel="stylesheet" href="${base}css/texas-editorial.css">\n`}  <link rel="stylesheet" href="${base}css/research-site.css">
+  <link rel="stylesheet" href="${base}css/research-site.css">
 ${pageKey === "home" || pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/home-draft.css">\n` : ""}${pageKey === "home" || pageKey === "spotlight" || pageKey.startsWith("spotlight/") ? `  <link rel="stylesheet" href="${base}css/spotlight-draft.css">\n` : ""}${pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/people-draft.css">\n` : ""}  <link rel="stylesheet" href="${base}css/site-chrome.css">
   <link rel="stylesheet" href="${base}css/ipnl-fonts.css">
+  <link rel="stylesheet" href="${base}css/site-redesign.css">
   <meta name="description" content="${htmlEscape(description)}">
   <meta property="og:title" content="${htmlEscape(title)} | ${htmlEscape(data.profile.name)}">
   <meta property="og:description" content="${htmlEscape(description)}">
@@ -199,7 +201,7 @@ ${pageKey === "home" || pageKey === "people" ? `  <link rel="stylesheet" href="$
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="https://blxchen.github.io/assets/orbital-horizon.webp">
 </head>
-<body data-page="${pageKey}" data-base="${base}">
+<body data-page="${pageKey}" data-base="${base}"${editorialPage ? ' class="editorial-page"' : ""}>
   <div id="site-shell"></div>
   <script src="${base}js/site-data.js"></script>
   <script src="${base}js/science/model.js"></script>

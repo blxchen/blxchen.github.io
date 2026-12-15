@@ -1856,6 +1856,7 @@ window.SITE_DATA = {
       "date": "2026-07-30",
       "title": "UAVLab and NavLab Available on GitHub",
       "dek": "Two public browser-based simulation projects cover UAV navigation, urban GNSS, sensor fusion, and atmospheric effects.",
+      "image": "assets/research-hero.webp",
       "body": [
         "UAVLab and NavLab are public browser-based simulation projects for exploring UAV navigation, urban GNSS, sensor fusion, and atmospheric effects.",
         "The experiments use synthetic scenarios and are intended for research exploration and education."
