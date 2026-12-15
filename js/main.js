@@ -427,7 +427,7 @@
         <span class="draft-city-caption" aria-hidden="true">Urban geometry / signal paths</span>
         <div class="draft-shell draft-hero-inner">
           <p class="draft-eyebrow">Brandon Ling-Xuan Chen <span>/</span> Positioning · Navigation · Timing</p>
-          <h1 id="draft-title">Finding position<br>when the world<br><em>gets in the way.</em></h1>
+          <h1 id="draft-title">Finding position when the world <em>gets in the way.</em></h1>
           <p class="draft-hero-copy">Research in urban GNSS, low Earth orbit navigation, and secure positioning in complex environments.</p>
           <div class="draft-tech-chips" aria-label="Research methods"><span>3DMA-GNSS</span><span>LEO PNT</span><span>Spoofing detection</span></div>
           <div class="draft-actions"><a class="draft-button draft-button-solid" href="${url("research/")}">Explore research <span aria-hidden="true">↗</span></a><a class="draft-button draft-button-outline" href="${url("research/publications/")}">See publications <span aria-hidden="true">↗</span></a></div>
