@@ -12,6 +12,25 @@ You usually do not need to edit `js/site-data.js` by hand. It is generated from 
 
 ## Basic Workflow
 
+For a new post, news item, media item, or publication, run one command from the repository root:
+
+```powershell
+node tools/new-content.js post urban-field-notes
+node tools/new-content.js news new-research-update
+node tools/new-content.js media interview-title
+node tools/new-content.js publication new-paper-title
+```
+
+The command creates a JSON file in `content/blog/`, `content/news/`, `content/media/`, or `content/publications/` from the matching template in `content/templates/`. Edit the example title and text, then run `node tools/generate-pages.js`. The new page and its list entry are generated automatically. Use a different slug for each item; the command will not overwrite an existing file.
+
+For media, replace the example `sourceUrl` with the public video, interview, or article URL. `sourceLabel` controls the link text on the media page. Delete both fields if there is no public source link.
+
+You can also copy a template directly in GitHub if you prefer editing there. The existing publication form at `/admin/` provides a guided alternative for publications.
+
+### Homepage draft
+
+The current review branch changes only the homepage layout. Its sections pull research areas, publications, projects, news, media, and posts from the JSON folders above. The homepage styling is in `css/home-draft.css`; the page markup is in `renderHome()` in `js/main.js`. Other page layouts remain available for the later redesign.
+
 1. Copy an existing `.json` file in the right `content/` folder.
 2. Rename the copied file.
 3. Edit the fields inside it.

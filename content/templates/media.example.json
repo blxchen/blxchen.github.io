@@ -1,0 +1,12 @@
+{
+  "slug": "new-media-item",
+  "date": "2026-12-16",
+  "title": "Title of the media item",
+  "dek": "A short description of the video, talk, interview, or coverage.",
+  "body": [
+    "Describe the video, talk, interview, or coverage."
+  ],
+  "sourceUrl": "",
+  "sourceLabel": "Watch or read the original",
+  "order": 0
+}

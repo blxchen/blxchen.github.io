@@ -38,7 +38,7 @@ function validateRecords(data) {
   const errors = [];
   for (const field of ["heroImage", "headshot"]) if (data.profile?.[field] && !fs.existsSync(path.join(root, data.profile[field]))) errors.push(`content/site.json: profile.${field} image ${data.profile[field]} does not exist`);
   const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-  const required = { researchAreas: ["title", "dek"], publications: ["title", "authors", "year", "status"], projects: ["title", "dek"], spotlight: ["title", "date", "dek"], team: ["name", "role"] };
+  const required = { researchAreas: ["title", "dek"], publications: ["title", "authors", "year", "status"], projects: ["title", "dek"], spotlight: ["title", "date", "dek"], team: ["name", "role"], blog: ["title", "date", "dek", "body"], news: ["title", "date", "dek", "body"], media: ["title", "date", "dek", "body"] };
   const slugs = {};
   for (const config of collectionConfigs) {
     const items = data[config.key] || [];
@@ -53,6 +53,7 @@ function validateRecords(data) {
       if (item.image && !fs.existsSync(path.join(root, item.image))) errors.push(`${location}: image ${item.image} does not exist`);
       if (item.photo && !fs.existsSync(path.join(root, item.photo))) errors.push(`${location}: photo ${item.photo} does not exist`);
       if (item.date && !validDate(item.date)) errors.push(`${location}: date must be a valid YYYY, YYYY-MM, or YYYY-MM-DD`);
+      if (item.sourceUrl && !/^https:\/\//i.test(item.sourceUrl)) errors.push(`${location}: sourceUrl must begin with https://`);
       if (config.key === "publications" && !/^(working paper|working project|in preparation|in progress since [a-z]+ \d{4}|under journal peer review|under review|conference peer review|journal revision process|accepted(?:, .+)?|published(?:, .+)?)$/i.test(item.status || "")) errors.push(`${location}: unsupported publication status ${item.status}`);
     }
   }
@@ -189,7 +190,7 @@ function htmlFor(pageKey, title, base, data) {
   <link rel="stylesheet" href="${base}css/xona-motion.css">
   <link rel="stylesheet" href="${base}css/research-areas.css">
 ${pageKey === "home" ? "" : `  <link rel="stylesheet" href="${base}css/texas-editorial.css">\n`}  <link rel="stylesheet" href="${base}css/research-site.css">
-  <meta name="description" content="${htmlEscape(description)}">
+${pageKey === "home" ? `  <link rel="stylesheet" href="${base}css/home-draft.css">\n` : ""}  <meta name="description" content="${htmlEscape(description)}">
   <meta property="og:title" content="${htmlEscape(title)} | ${htmlEscape(data.profile.name)}">
   <meta property="og:description" content="${htmlEscape(description)}">
   <meta property="og:type" content="website">

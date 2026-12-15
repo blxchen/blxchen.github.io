@@ -1,0 +1,11 @@
+{
+  "slug": "new-post",
+  "date": "2026-12-16",
+  "title": "Title of the post",
+  "dek": "A short summary for cards and search results.",
+  "body": [
+    "Opening paragraph.",
+    "Second paragraph."
+  ],
+  "order": 0
+}

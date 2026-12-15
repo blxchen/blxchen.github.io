@@ -388,14 +388,45 @@
   }
 
   function renderHome() {
-    const publications = (data.publications || []).filter((item) => item.featured).concat((data.publications || []).filter((item) => !item.featured)).slice(0, 3);
-    const projects = (data.projects || []).filter((item) => item.featured).slice(0, 3);
-    return `<section class="academic-hero"><img class="academic-hero-image" src="${asset(data.profile.heroImage || "assets/orbital-horizon.webp")}" alt="Earth horizon above the atmosphere" fetchpriority="high"><div class="academic-hero-shade"></div><img class="hero-satellite" src="${asset("assets/satellite.svg")}" alt="" aria-hidden="true"><div class="academic-wrap academic-hero-content"><p class="academic-kicker">Brandon Ling-Xuan Chen / Navigation research</p><h1>Understanding<br>signals.<br>Advancing <em>navigation.</em></h1><span class="hero-rule" aria-hidden="true"></span><p class="academic-hero-intro">Research in GNSS, LEO PNT, and urban positioning at the intersection of geodesy, signal processing, and aerospace.</p><div class="academic-actions"><a class="academic-button primary" href="${url("research/")}">Explore Research <span aria-hidden="true">↗</span></a><a class="academic-button secondary" href="${url("about/")}">About Me <span aria-hidden="true">↗</span></a></div></div><div class="hero-focus academic-wrap" aria-label="Research focus"><a href="${url("research/areas/urban-gnss/")}"><span>01</span><strong>GNSS &amp; LEO PNT</strong><small>Multi-constellation navigation</small></a><a href="${url("research/areas/multipath-nlos-urban-canyons/")}"><span>02</span><strong>Urban Positioning</strong><small>3D geometry &amp; multipath</small></a><a href="${url("research/areas/navigation-integrity/")}"><span>03</span><strong>Navigation Integrity</strong><small>Reliability in complex scenes</small></a></div></section>
+    const areas = (data.researchAreas || []).filter((area) => area.primary !== false).slice(0, 5);
+    const papers = (data.publications || []).filter((item) => item.featured).concat((data.publications || []).filter((item) => !item.featured)).slice(0, 3);
+    const projects = (data.projects || []).filter((item) => item.featured).slice(0, 2);
+    const updates = [
+      ...(data.news || []).map((item) => ({ ...item, kind: "News" })),
+      ...(data.media || []).map((item) => ({ ...item, kind: "Media" })),
+      ...(data.blog || []).map((item) => ({ ...item, kind: "Post" }))
+    ].sort((a, b) => String(b.date || "").localeCompare(String(a.date || ""))).slice(0, 4);
+    return `
+      <section class="draft-hero" aria-labelledby="draft-title">
+        <img class="draft-hero-image" src="${asset("assets/kaohsiung-backdrop.webp")}" alt="Dense city beside the harbor" fetchpriority="high">
+        <div class="draft-hero-wash" aria-hidden="true"></div>
+        <div class="draft-hero-orbit" aria-hidden="true"><i></i><i></i><b></b></div>
+        <div class="draft-shell draft-hero-inner">
+          <p class="draft-eyebrow">Brandon Ling-Xuan Chen <span>/</span> Positioning · Navigation · Timing</p>
+          <h1 id="draft-title">Finding position<br>when the world<br><em>gets in the way.</em></h1>
+          <p class="draft-hero-copy">Research in urban GNSS, low Earth orbit navigation, and reliable positioning in complex environments.</p>
+          <div class="draft-actions"><a class="draft-button draft-button-solid" href="${url("research/")}">Explore research <span aria-hidden="true">↗</span></a><a class="draft-button draft-button-outline" href="${url("research/publications/")}">See publications <span aria-hidden="true">↗</span></a></div>
+          <div class="draft-hero-foot"><span>Research Assistant · Hong Kong Polytechnic University</span><span>GNSS / LEO PNT / Urban navigation</span></div>
+        </div>
+      </section>
+      <nav class="draft-wayfinding" aria-label="Research shortcuts"><div class="draft-shell draft-wayfinding-grid">
+        <a href="${url("research/areas/urban-gnss/")}"><span>01 / Urban GNSS</span><strong>See through the canyon</strong><b aria-hidden="true">↗</b></a>
+        <a href="${url("research/areas/leo-pnt/")}"><span>02 / LEO PNT</span><strong>Navigate from new orbits</strong><b aria-hidden="true">↗</b></a>
+        <a href="${url("research/areas/remote-sensing/")}"><span>03 / Remote sensing</span><strong>Read the atmosphere</strong><b aria-hidden="true">↗</b></a>
+      </div></nav>
+      <section class="draft-intro draft-section"><div class="draft-shell draft-intro-grid">
+        <p class="draft-section-label reveal">Research perspective <span>01</span></p>
+        <div class="reveal"><h2>Navigation is a question of <em>evidence.</em></h2><p>Satellite signals become difficult to trust among tall buildings, changing atmospheres, and unfamiliar orbits. My work studies the geometry and measurements behind a position, then asks how to make that position more dependable.</p><a class="draft-text-link" href="${url("about/")}">About my work <span aria-hidden="true">↗</span></a></div>
+      </div></section>
+      <section class="draft-areas draft-section" id="research-areas"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">Research areas <span>02</span></p><h2>Problems I work on</h2></div><a class="draft-text-link" href="${url("research/areas/")}">All research areas <span aria-hidden="true">↗</span></a></div>
+        <div class="draft-area-grid">${areas.map((area, index) => `<a class="draft-area-card reveal" href="${url(area.url)}"><div class="draft-area-image"><img src="${asset(area.slug === "leo-pnt" ? "assets/urban-leo-line-of-sight.svg" : area.image)}" loading="lazy" alt=""></div><div class="draft-area-body"><span>${String(index + 1).padStart(2, "0")} / ${text((area.tags || [])[0] || "Research")}</span><h3>${text(area.title)}</h3><p>${text(area.dek)}</p><b aria-hidden="true">↗</b></div></a>`).join("")}</div>
+      </div></section>
+      <div class="draft-science-topline"><div class="draft-shell"><span>03 / Interactive methods</span><span>Synthetic data · Adjustable model</span></div></div>
       ${scientificDashboard()}
-      <section class="academic-section" id="research-areas"><div class="academic-wrap"><div class="section-heading research-heading"><div><p class="academic-kicker">Research areas</p><h2>Where the work happens</h2><p>Connected questions in urban positioning, satellite navigation, and environmental sensing.</p></div><a class="section-link" href="${url("research/areas/")}">View all areas <span aria-hidden="true">↗</span></a></div><div class="academic-card-grid">${data.researchAreas.filter((area) => area.primary !== false).map((area) => `<a class="academic-card research-feature" href="${url(area.url)}"><img src="${asset(area.slug === "leo-pnt" ? "assets/urban-leo-line-of-sight.svg" : area.image)}" loading="lazy" alt=""><div><small>${text((area.tags || [])[0] || "Research")}</small><h3>${text(area.slug === "leo-pnt" ? "Urban LEO Positioning" : area.title)}</h3><p>${text(area.dek)}</p><span class="card-link">Explore area <span aria-hidden="true">↗</span></span></div></a>`).join("")}</div></div></section>
-      <section class="academic-section publications-section"><div class="academic-wrap"><div class="section-heading"><p class="academic-kicker">Research record</p><h2>Selected publications</h2><p>Each manuscript and contribution is labeled with its current status.</p><a class="section-link" href="${url("research/publications/")}">All publications</a></div><div class="academic-list">${publications.map((item) => `<a class="academic-paper" href="${url(item.url)}"><span class="paper-status">${text(item.status || item.type)}</span><h3>${text(item.title)}</h3><span>${text(Array.isArray(item.authors) ? item.authors.join(", ") : item.authors)}</span><span>${text(item.venue)} · ${text(item.year)}</span></a>`).join("")}</div></div></section>
-      <section class="academic-section projects-section"><div class="academic-wrap"><div class="section-heading"><p class="academic-kicker">Open source work</p><h2>Featured projects</h2><p>Experimental tools for asking better navigation questions.</p><a class="section-link" href="${url("projects/")}">All projects</a></div><div class="academic-card-grid projects-grid">${projects.map((item) => `<a class="academic-card" href="${url(item.url)}"><img src="${asset(item.image)}" loading="lazy" alt=""><div><small>Project</small><h3>${text(item.title)}</h3><p>${text(item.dek)}</p><span class="card-link">View project</span></div></a>`).join("")}</div></div></section>
-      <section class="academic-section spotlight-section"><div class="academic-wrap"><div class="section-heading"><p class="academic-kicker">Recent notes</p><h2>Spotlight</h2><a class="section-link" href="${url("spotlight/")}">All updates</a></div><div class="academic-list">${data.spotlight.slice(0, 3).map((item) => `<a class="academic-paper" href="${url(item.url)}"><span class="paper-status">${text(item.category)} · ${text(item.date)}</span><h3>${text(item.title)}</h3><span>${text(item.dek)}</span></a>`).join("")}</div></div></section>`;
+      <section class="draft-record draft-section"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">Research record <span>04</span></p><h2>Selected publications</h2></div><a class="draft-text-link" href="${url("research/publications/")}">Full list <span aria-hidden="true">↗</span></a></div><div class="draft-row-list">${papers.map((paper) => `<a class="draft-record-row reveal" href="${url(paper.url)}"><span class="draft-row-meta">${text(paper.status || paper.type)} · ${text(paper.year)}</span><span class="draft-row-title">${text(paper.title)}<small>${text(Array.isArray(paper.authors) ? paper.authors.join(", ") : paper.authors)}</small></span><b aria-hidden="true">↗</b></a>`).join("")}</div></div></section>
+      <section class="draft-projects draft-section"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">Open research tools <span>05</span></p><h2>Projects in practice</h2></div><a class="draft-text-link" href="${url("projects/")}">All projects <span aria-hidden="true">↗</span></a></div><div class="draft-project-grid">${projects.map((project) => `<a class="draft-project-card reveal" href="${url(project.url)}"><img src="${asset(project.image)}" loading="lazy" alt=""><div><span>Project / Open source</span><h3>${text(project.title)}</h3><p>${text(project.dek)}</p><b>Explore project <span aria-hidden="true">↗</span></b></div></a>`).join("")}</div></div></section>
+      <section class="draft-updates draft-section"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">From the desk <span>06</span></p><h2>Recent updates</h2></div><div class="draft-update-links"><a href="${url("news/")}">News</a><a href="${url("media/")}">Media</a><a href="${url("blog/")}">Posts</a></div></div><div class="draft-row-list">${updates.map((item) => `<a class="draft-update-row reveal" href="${url(item.url)}"><span>${text(item.kind)} / ${text(item.date || "")}</span><strong>${text(item.title)}</strong><b aria-hidden="true">↗</b></a>`).join("")}</div></div></section>
+    `;
   }
 
   function renderAbout() {
@@ -1346,7 +1377,7 @@
       <section class="page-hero">${backLink(backPath, `Back to ${type}`)}${sectionHeader(type, item.title, item.dek)}</section>
       <section class="article-layout">
         <aside class="side-index reveal"><span>${item.date || ""}</span><a href="${url(backPath)}">Back to list</a></aside>
-        <article class="prose reveal">${bodyText.map((paragraph) => `<p>${paragraph}</p>`).join("")}</article>
+        <article class="prose reveal">${bodyText.map((paragraph) => `<p>${paragraph}</p>`).join("")}${item.sourceUrl ? `<p><a href="${attr(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${text(item.sourceLabel || "Open original source")} ↗</a></p>` : ""}</article>
       </section>
     `;
   }

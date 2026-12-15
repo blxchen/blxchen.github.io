@@ -1,0 +1,10 @@
+{
+  "slug": "new-update",
+  "date": "2026-12-16",
+  "title": "Title of the update",
+  "dek": "A short factual summary of the news.",
+  "body": [
+    "What happened, when, and why it matters."
+  ],
+  "order": 0
+}
