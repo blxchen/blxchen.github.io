@@ -1,0 +1,45 @@
+/* The same Latin font families and weights used by IPNL, served locally. */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../assets/fonts/fraunces-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../assets/fonts/mulish-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/ibm-plex-mono-400-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/ibm-plex-mono-500-latin.woff2") format("woff2");
+}
+
+body { font-family: "Mulish", system-ui, sans-serif !important; }
+body #main :is(h1,h2,h3,h4),
+body .site-header .site-brand-name,
+body .footer-statement h2,
+body .footer-brand-block strong { font-family: "Fraunces", Georgia, serif !important; }
+body #main :is(h1,h2,h3,h4) { font-weight: 600 !important; }
+body #main .eyebrow { font-family: "IBM Plex Mono", Consolas, monospace !important; font-weight: 500 !important; }
+body[data-page="home"] #main h1 { font-weight: 700 !important; }
+body[data-page="home"] #main h2 { font-weight: 600 !important; }
+body[data-page="home"] #main h3 { font-weight: 600 !important; }
+body[data-page="spotlight"] #main h1,
+body[data-page^="spotlight/"] #main h1 { font-weight: 700 !important; }
+body .site-header .site-brand-name { font-weight: 700 !important; }
+body .footer-statement h2,
+body .footer-brand-block strong { font-weight: 600 !important; }
