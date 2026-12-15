@@ -408,14 +408,21 @@
           <p class="draft-eyebrow">Brandon Ling-Xuan Chen <span>/</span> Positioning · Navigation · Timing</p>
           <h1 id="draft-title">Finding position<br>when the world<br><em>gets in the way.</em></h1>
           <p class="draft-hero-copy">Research in urban GNSS, low Earth orbit navigation, and secure positioning in complex environments.</p>
+          <div class="draft-tech-chips" aria-label="Research methods"><span>3DMA-GNSS</span><span>LEO PNT</span><span>Spoofing detection</span></div>
           <div class="draft-actions"><a class="draft-button draft-button-solid" href="${url("research/")}">Explore research <span aria-hidden="true">↗</span></a><a class="draft-button draft-button-outline" href="${url("research/publications/")}">See publications <span aria-hidden="true">↗</span></a></div>
           <div class="draft-hero-foot"><span>Research Assistant · Hong Kong Polytechnic University</span><span>GNSS / LEO PNT / Urban navigation</span></div>
         </div>
       </section>
+      <section class="draft-signal-strip" aria-label="Research focus"><div class="draft-shell draft-signal-grid reveal">
+        <div class="draft-signal-state"><i aria-hidden="true"></i><span>Research focus</span><strong>Active</strong></div>
+        <div><span>Environment</span><strong>Urban canyons</strong></div>
+        <div><span>Measurements</span><strong>GNSS + LEO signals</strong></div>
+        <div><span>Goal</span><strong>Resilient positioning</strong></div>
+      </div></section>
       <nav class="draft-wayfinding" aria-label="Research shortcuts"><div class="draft-shell draft-wayfinding-grid">
-        <a href="${url("research/areas/urban-gnss/")}"><span>01 / Urban GNSS</span><strong>See through the canyon</strong><b aria-hidden="true">↗</b></a>
-        <a href="${url("research/areas/leo-pnt/")}"><span>02 / LEO PNT</span><strong>Navigate from new orbits</strong><b aria-hidden="true">↗</b></a>
-        <a href="${url("research/areas/remote-sensing/")}"><span>03 / Remote sensing</span><strong>Read the atmosphere</strong><b aria-hidden="true">↗</b></a>
+        <a class="reveal" href="${url("research/areas/urban-gnss/")}"><span>01 / Urban GNSS</span><strong>See through the canyon</strong><b aria-hidden="true">↗</b></a>
+        <a class="reveal" href="${url("research/areas/leo-pnt/")}"><span>02 / LEO PNT</span><strong>Navigate from new orbits</strong><b aria-hidden="true">↗</b></a>
+        <a class="reveal" href="${url("research/areas/remote-sensing/")}"><span>03 / Remote sensing</span><strong>Read the atmosphere</strong><b aria-hidden="true">↗</b></a>
       </div></nav>
       <section class="draft-intro draft-section"><div class="draft-shell draft-intro-grid">
         <p class="draft-section-label reveal">Research perspective <span>01</span></p>
@@ -1677,6 +1684,7 @@
 
       item.classList.add("is-revealing");
       item.style.transitionDelay = `${delay}ms`;
+      item.style.setProperty("--scan-delay", `${delay + 180}ms`);
       item.addEventListener("transitionend", onTransitionEnd);
       item.classList.add("visible", "is-revealed");
 
@@ -1697,6 +1705,7 @@
             revealEffectCard(item, delay);
           } else {
             item.style.transitionDelay = `${delay}ms`;
+            item.style.setProperty("--scan-delay", `${delay + 180}ms`);
             item.classList.add("visible", "is-revealed");
           }
           observer.unobserve(item);
@@ -1707,7 +1716,7 @@
   }
 
   function bindInteractiveCards() {
-    const cards = document.querySelectorAll(".research-card, .research-row, .research-area-card, .ecosystem-card, .collection-card, .publication-card, .person-card, .cv-card, .notice-panel, .intro-panel, .portrait-card, .contact-card, .home-tab-panel, .cap-card, .status-panel, .status-card, .involved-card, .recruitment-card, .application-panel");
+    const cards = document.querySelectorAll(".research-card, .research-row, .research-area-card, .ecosystem-card, .collection-card, .publication-card, .person-card, .cv-card, .notice-panel, .intro-panel, .portrait-card, .contact-card, .home-tab-panel, .cap-card, .status-panel, .status-card, .involved-card, .recruitment-card, .application-panel, .draft-area-card, .draft-project-card");
     cards.forEach((card) => card.classList.add("motion-card", "effect-card"));
 
     if (window.matchMedia("(pointer: coarse), (prefers-reduced-motion: reduce)").matches) return;
