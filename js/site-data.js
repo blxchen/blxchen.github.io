@@ -1870,6 +1870,7 @@ window.SITE_DATA = {
       "date": "2026-07-30",
       "title": "Building UAVLab as a Multi-Sensor Navigation Sandbox",
       "dek": "Project notes on a local WebGL environment for UAV dynamics, GNSS, urban navigation, and sensor fusion.",
+      "image": "assets/kaohsiung-backdrop.webp",
       "body": [
         "UAVLab is an open-source engineering sandbox that runs locally in a web browser. It brings together a 3D city environment, UAV motion, multi-constellation GNSS, inertial sensing, LiDAR, cameras, atmospheric effects, and urban signal blockage.",
         "The simulator is designed for exploration and education rather than certified flight or navigation. It supports comparisons between weighted least squares, 3D mapping-aided methods, NLOS weighting, and factor graph optimization using synthetic scenarios."
@@ -1882,6 +1883,7 @@ window.SITE_DATA = {
       "date": "2026-07-30",
       "title": "What NavLab Simulates in Urban GNSS",
       "dek": "A project note on satellite geometry, 3DMA, atmospheric delay, and synthetic ionospheric disturbances.",
+      "image": "assets/orbital-horizon.webp",
       "body": [
         "NavLab is an interactive browser laboratory for examining how satellite geometry, buildings, measurement error, and atmospheric delay affect a GNSS position solution.",
         "The project compares weighted least squares, 3D mapping-aided GNSS, and factor graph optimization. Its typhoon and travelling-ionospheric-disturbance scenarios are synthetic educational models, not official space-weather products."

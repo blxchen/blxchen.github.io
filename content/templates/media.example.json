@@ -3,6 +3,7 @@
   "date": "2026-12-16",
   "title": "Title of the media item",
   "dek": "A short description of the video, talk, interview, or coverage.",
+  "image": "assets/orbital-horizon.webp",
   "body": [
     "Describe the video, talk, interview, or coverage."
   ],

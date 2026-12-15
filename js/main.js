@@ -388,15 +388,33 @@
       </div></div></section>`;
   }
 
+  function editorialStories() {
+    const sources = [
+      [data.spotlight || [], "Spotlight", "assets/research-hero.webp"],
+      [data.news || [], "News", "assets/kaohsiung-backdrop.webp"],
+      [data.media || [], "Media", "assets/orbital-horizon.webp"],
+      [data.blog || [], "Research note", "assets/kaohsiung-backdrop.webp"]
+    ];
+    const seen = new Set();
+    return sources.flatMap(([items, kind, fallbackImage]) => items.map((item) => ({ ...item, kind, cardImage: item.image || fallbackImage })))
+      .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))
+      .filter((item) => {
+        const key = String(item.title).toLowerCase();
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+  }
+
+  function storyCard(item, index = 0) {
+    return `<a class="spotlight-card reveal" href="${url(item.url)}"><div class="spotlight-card-image"><img src="${asset(item.cardImage)}" loading="lazy" alt=""></div><div class="spotlight-card-body"><span class="spotlight-card-meta">${text(item.category || item.kind)} <i aria-hidden="true">/</i> ${text(item.date || "")}</span><h3>${text(item.title)}</h3><p>${text(item.dek)}</p><span class="spotlight-card-link">Read story <b aria-hidden="true">↗</b></span></div></a>`;
+  }
+
   function renderHome() {
     const areas = (data.researchAreas || []).filter((area) => area.primary !== false).slice(0, 6);
     const papers = (data.publications || []).filter((item) => item.featured).concat((data.publications || []).filter((item) => !item.featured)).slice(0, 3);
     const projects = (data.projects || []).filter((item) => item.featured).slice(0, 2);
-    const updates = [
-      ...(data.news || []).map((item) => ({ ...item, kind: "News" })),
-      ...(data.media || []).map((item) => ({ ...item, kind: "Media" })),
-      ...(data.blog || []).map((item) => ({ ...item, kind: "Post" }))
-    ].sort((a, b) => String(b.date || "").localeCompare(String(a.date || ""))).slice(0, 4);
+    const updates = editorialStories().slice(0, 3);
     return `
       <section class="draft-hero" aria-labelledby="draft-title">
         <img class="draft-hero-image" src="${asset("assets/kaohsiung-backdrop.webp")}" alt="Dense city beside the harbor" fetchpriority="high">
@@ -435,7 +453,7 @@
       ${scientificDashboard()}
       <section class="draft-record draft-section"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">Research record <span>04</span></p><h2>Selected publications</h2></div><a class="draft-text-link" href="${url("research/publications/")}">Full list <span aria-hidden="true">↗</span></a></div><div class="draft-row-list">${papers.map((paper) => `<a class="draft-record-row reveal" href="${url(paper.url)}"><span class="draft-row-meta">${text(paper.status || paper.type)} · ${text(paper.year)}</span><span class="draft-row-title">${text(paper.title)}<small>${text(Array.isArray(paper.authors) ? paper.authors.join(", ") : paper.authors)}</small></span><b aria-hidden="true">↗</b></a>`).join("")}</div></div></section>
       <section class="draft-projects draft-section"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">Open research tools <span>05</span></p><h2>Projects in practice</h2></div><a class="draft-text-link" href="${url("projects/")}">All projects <span aria-hidden="true">↗</span></a></div><div class="draft-project-grid">${projects.map((project) => `<a class="draft-project-card reveal" href="${url(project.url)}"><img src="${asset(project.image)}" loading="lazy" alt=""><div><span>Project / Open source</span><h3>${text(project.title)}</h3><p>${text(project.dek)}</p><b>Explore project <span aria-hidden="true">↗</span></b></div></a>`).join("")}</div></div></section>
-      <section class="draft-updates draft-section"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">From the desk <span>06</span></p><h2>Recent updates</h2></div><div class="draft-update-links"><a href="${url("news/")}">News</a><a href="${url("media/")}">Media</a><a href="${url("blog/")}">Posts</a></div></div><div class="draft-row-list">${updates.map((item) => `<a class="draft-update-row reveal" href="${url(item.url)}"><span>${text(item.kind)} / ${text(item.date || "")}</span><strong>${text(item.title)}</strong><b aria-hidden="true">↗</b></a>`).join("")}</div></div></section>
+      <section class="draft-updates draft-section"><div class="draft-shell"><div class="draft-section-head reveal"><div><p class="draft-section-label">From the field <span>06</span></p><h2>Spotlight</h2></div><a class="draft-text-link" href="${url("spotlight/")}">All stories <span aria-hidden="true">↗</span></a></div><div class="spotlight-card-grid">${updates.map(storyCard).join("")}</div><div class="draft-update-links"><a href="${url("news/")}">News</a><a href="${url("media/")}">Media</a><a href="${url("blog/")}">Research notes</a></div></div></section>
     `;
   }
 
@@ -1404,10 +1422,12 @@
     return `<section class="page-hero">${backLink("projects/", "All projects")}${sectionHeader("Project", item.title, item.dek)}</section><section class="academic-detail academic-wrap"><img class="detail-image" src="${asset(item.image)}" alt="" loading="lazy"><article><h2>Research motivation</h2><p>${text(item.motivation)}</p><h2>Methods</h2><ul>${(item.methods || []).map((method) => `<li>${text(method)}</li>`).join("")}</ul><h2>Results and scope</h2><p>${text(item.results || "Results have not been posted.")}</p>${item.github ? `<p><a href="${attr(item.github)}" target="_blank" rel="noopener noreferrer">Open GitHub repository</a></p>` : ""}<h2>Related research</h2><ul>${areas.map((area) => `<li><a href="${url(area.url)}">${text(area.title)}</a></li>`).join("") || "<li>Not assigned yet.</li>"}</ul>${papers.length ? `<h2>Related publications</h2><ul>${papers.map((paper) => `<li><a href="${url(paper.url)}">${text(paper.title)}</a></li>`).join("")}</ul>` : ""}<h2>Contributors</h2><ul>${people.map((person) => `<li><a href="${url(person.url)}">${text(person.name)}</a></li>`).join("") || "<li>Not listed.</li>"}</ul></article></section>`;
   }
   function renderSpotlight() {
-    return `<section class="page-hero">${sectionHeader(page.kicker, page.title, page.intro)}</section><section class="academic-section"><div class="academic-wrap"><div class="academic-list">${(data.spotlight || []).map((item) => `<a class="academic-paper" href="${url(item.url)}"><span class="paper-status">${text(item.category)} · ${text(item.date)}</span><h3>${text(item.title)}</h3><span>${text(item.dek)}</span></a>`).join("")}</div></div></section>`;
+    const stories = editorialStories();
+    return `<section class="spotlight-hero"><div class="spotlight-shell"><p class="spotlight-eyebrow">Field notes / Research updates</p><h1>Spotlight<span>.</span></h1><p>Stories from the work: navigation tools, methods, and research in progress.</p></div></section><section class="spotlight-feed"><div class="spotlight-shell"><div class="spotlight-feed-head"><span>Latest stories</span><span>${String(stories.length).padStart(2, "0")} entries</span></div><div class="spotlight-card-grid spotlight-card-grid-index">${stories.map(storyCard).join("")}</div><nav class="spotlight-feed-nav" aria-label="More updates"><a href="${url("news/")}">News ↗</a><a href="${url("media/")}">Media ↗</a><a href="${url("blog/")}">Research notes ↗</a></nav></div></section>`;
   }
   function renderSpotlightEntry(item) {
-    return `<section class="page-hero">${backLink("spotlight/", "All spotlight")}${sectionHeader(item.category, item.title, item.dek)}</section><section class="academic-detail academic-wrap"><img class="detail-image" src="${asset(item.image)}" alt="" loading="lazy"><article><p class="academic-kicker">${text(item.date)}</p>${(item.body || []).map((paragraph) => `<p>${text(paragraph)}</p>`).join("")}${item.relatedLinks?.length ? `<h2>Related links</h2><ul>${item.relatedLinks.map((link) => `<li><a href="${url(link.href)}">${text(link.label)}</a></li>`).join("")}</ul>` : ""}</article></section>`;
+    const related = editorialStories().filter((story) => story.slug !== item.slug).slice(0, 2);
+    return `<section class="spotlight-article-hero"><div class="spotlight-shell"><a class="spotlight-back" href="${url("spotlight/")}">← All stories</a><p class="spotlight-eyebrow">${text(item.category)} / ${text(item.date)}</p><h1>${text(item.title)}</h1><p class="spotlight-article-dek">${text(item.dek)}</p></div></section><div class="spotlight-article-image"><img src="${asset(item.image)}" alt=""></div><article class="spotlight-article spotlight-shell">${(item.body || []).map((paragraph) => `<p>${text(paragraph)}</p>`).join("")}${item.relatedLinks?.length ? `<div class="spotlight-related-links"><h2>Explore the work</h2>${item.relatedLinks.map((link) => `<a href="${url(link.href)}">${text(link.label)} <span aria-hidden="true">↗</span></a>`).join("")}</div>` : ""}</article><section class="spotlight-more"><div class="spotlight-shell"><div class="spotlight-feed-head"><span>Continue reading</span><a href="${url("spotlight/")}">All stories ↗</a></div><div class="spotlight-card-grid">${related.map(storyCard).join("")}</div></div></section>`;
   }
 
   function renderEntry(item, type, backPath) {

@@ -2,14 +2,24 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
-const types = { post: "blog", news: "news", media: "media", publication: "publications" };
+const types = {
+  post: ["blog", "blog"],
+  news: ["news", "news"],
+  media: ["media", "media"],
+  publication: ["publications", "publication"],
+  spotlight: ["spotlight", "spotlight"],
+  project: ["projects", "project"],
+  "research-area": ["research-areas", "research-area"],
+  person: ["team", "person"],
+  recruitment: ["recruitment", "recruitment"]
+};
 const [type, slug] = process.argv.slice(2);
-const folder = types[type];
-if (!folder || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug || "")) {
-  console.error("Usage: node tools/new-content.js <post|news|media|publication> <lowercase-slug>");
+const config = types[type];
+if (!config || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug || "")) {
+  console.error(`Usage: node tools/new-content.js <${Object.keys(types).join("|")}> <lowercase-slug>`);
   process.exit(1);
 }
-const templateName = type === "post" ? "blog" : type;
+const [folder, templateName] = config;
 const source = path.join(root, "content", "templates", `${templateName}.example.json`);
 const target = path.join(root, "content", folder, `${slug}.json`);
 if (fs.existsSync(target)) {

@@ -12,24 +12,31 @@ You usually do not need to edit `js/site-data.js` by hand. It is generated from 
 
 ## Basic Workflow
 
-For a new post, news item, media item, or publication, run one command from the repository root:
+Create a new page from a JSON starter with one command from the repository root:
 
 ```powershell
 node tools/new-content.js post urban-field-notes
 node tools/new-content.js news new-research-update
 node tools/new-content.js media interview-title
 node tools/new-content.js publication new-paper-title
+node tools/new-content.js spotlight field-test-update
+node tools/new-content.js project new-research-tool
+node tools/new-content.js research-area new-research-direction
+node tools/new-content.js person collaborator-name
+node tools/new-content.js recruitment new-opportunity
 ```
 
-The command creates a JSON file in `content/blog/`, `content/news/`, `content/media/`, or `content/publications/` from the matching template in `content/templates/`. Edit the example title and text, then run `node tools/generate-pages.js`. The new page and its list entry are generated automatically. Use a different slug for each item; the command will not overwrite an existing file.
+The command creates a JSON file in the matching `content/` folder from a template. Edit the example title and text, then run `node tools/generate-pages.js`. The new page and its list entry are generated automatically. Use a different slug for each item; the command will not overwrite an existing file. The generator checks record links and images, so replace template references that do not apply.
 
 For media, replace the example `sourceUrl` with the public video, interview, or article URL. `sourceLabel` controls the link text on the media page. Delete both fields if there is no public source link.
 
 You can also copy a template directly in GitHub if you prefer editing there. The existing publication form at `/admin/` provides a guided alternative for publications.
 
-### Homepage draft
+### Homepage and Spotlight draft
 
-The current review branch changes only the homepage layout. Its sections pull research areas, publications, projects, news, media, and posts from the JSON folders above. The homepage styling is in `css/home-draft.css`; the page markup is in `renderHome()` in `js/main.js`. Other page layouts remain available for the later redesign.
+The homepage pulls research areas, publications, projects, Spotlight, news, media, and posts from the JSON folders above. Its layout is in `renderHome()` in `js/main.js` and `css/home-draft.css`. The photo cards use `css/spotlight-draft.css`. The Spotlight index automatically combines dated Spotlight, news, media, and blog items; it links each card to its own page. Matching titles are shown once. Put an optional `"image": "assets/your-photo.webp"` field in a news, media, or blog JSON file for its card image. Upload that image to `assets/` first. Without the field, the card uses an existing site image.
+
+For a dedicated Spotlight article, run `node tools/new-content.js spotlight your-story-slug`. Edit `title`, `date`, `category`, `dek`, `image`, `body`, and optional `relatedLinks` in the created JSON file. Run the generator; it creates `spotlight/your-story-slug/` and adds the article to the Spotlight index and homepage automatically.
 
 1. Copy an existing `.json` file in the right `content/` folder.
 2. Rename the copied file.

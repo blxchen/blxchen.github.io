@@ -3,14 +3,14 @@
 /* Homepage draft: original academic identity using warm editorial surfaces and
    restrained motion. Subpages keep their existing styles until review. */
 body[data-page="home"] {
-  --draft-ink: #1a2142;
-  --draft-deep: #171d43;
-  --draft-indigo: #34469a;
-  --draft-red: #bd4b49;
+  --draft-ink: #1a1f3a;
+  --draft-deep: #161b40;
+  --draft-indigo: #2d3b97;
+  --draft-red: #d3313a;
   --draft-engineering: #b45d32;
   --draft-paper: #faf7f1;
-  --draft-soft: #f2ede3;
-  --draft-rule: #ddd8cd;
+  --draft-soft: #f4efe5;
+  --draft-rule: #e7e1d6;
   background: var(--draft-paper);
   color: var(--draft-ink);
   font: 400 1rem/1.65 "Mulish", system-ui, sans-serif;
@@ -403,3 +403,29 @@ body[data-page="home"] .draft-update-row.reveal.is-revealed::before { animation:
   body[data-page="home"] .draft-area-card.motion-card,
   body[data-page="home"] .draft-project-card.motion-card { transform: none !important; }
 }
+
+/* IPNL-inspired card template: cream field, white paper, indigo and red top rules. */
+body[data-page="home"] .draft-areas { background: #f4efe5; }
+body[data-page="home"] .draft-projects { background: #f4efe5; }
+body[data-page="home"] .draft-area-card,
+body[data-page="home"] .draft-project-card { border: 1px solid #e7e1d6; border-top: 4px solid #2d3b97; border-radius: 10px; background: #fff; box-shadow: 0 4px 17px rgba(22,27,64,.045); }
+body[data-page="home"] .draft-area-card:nth-child(3n+2),
+body[data-page="home"] .draft-project-card:nth-child(2n) { border-top-color: #d3313a; }
+body[data-page="home"] .draft-area-card:hover,
+body[data-page="home"] .draft-project-card:hover { border-color: #d8d0c2; border-top-color: #2d3b97; box-shadow: 0 18px 35px rgba(22,27,64,.13); }
+body[data-page="home"] .draft-area-card:nth-child(3n+2):hover,
+body[data-page="home"] .draft-project-card:nth-child(2n):hover { border-top-color: #d3313a; }
+body[data-page="home"] .draft-area-security,
+body[data-page="home"] .draft-area-security:hover,
+body[data-page="home"] .draft-area-security.motion-card.is-hovered { border-color: #161b40; border-top-color: #d3313a; background: #161b40; }
+body[data-page="home"] .draft-area-body h3,
+body[data-page="home"] .draft-project-card h3 { font-weight: 600 !important; }
+body[data-page="home"] .draft-area-index,
+body[data-page="home"] .draft-area-methods span { color: #2d3b97; }
+body[data-page="home"] .draft-area-security .draft-area-index,
+body[data-page="home"] .draft-area-security .draft-area-methods span { color: #efb5b8; }
+body[data-page="home"] .draft-area-cta b { color: #d3313a; }
+body[data-page="home"] .draft-area-security .draft-area-cta b { color: #efb5b8; }
+body[data-page="home"] .draft-update-links { margin-top: 1.65rem; }
+body[data-page="home"] .spotlight-card.reveal { transition: opacity .7s ease, transform .7s cubic-bezier(.22,.61,.36,1), box-shadow .28s ease; }
+body[data-page="home"] .spotlight-card.reveal.visible:hover { transform: translateY(-6px); }

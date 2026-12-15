@@ -3,6 +3,7 @@
   "date": "2026-12-16",
   "title": "Title of the post",
   "dek": "A short summary for cards and search results.",
+  "image": "assets/research-hero.webp",
   "body": [
     "Opening paragraph.",
     "Second paragraph."

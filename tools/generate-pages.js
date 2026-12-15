@@ -190,7 +190,7 @@ function htmlFor(pageKey, title, base, data) {
   <link rel="stylesheet" href="${base}css/xona-motion.css">
   <link rel="stylesheet" href="${base}css/research-areas.css">
 ${pageKey === "home" ? "" : `  <link rel="stylesheet" href="${base}css/texas-editorial.css">\n`}  <link rel="stylesheet" href="${base}css/research-site.css">
-${pageKey === "home" || pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/home-draft.css">\n` : ""}${pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/people-draft.css">\n` : ""}  <link rel="stylesheet" href="${base}css/site-chrome.css">
+${pageKey === "home" || pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/home-draft.css">\n` : ""}${pageKey === "home" || pageKey === "spotlight" || pageKey.startsWith("spotlight/") ? `  <link rel="stylesheet" href="${base}css/spotlight-draft.css">\n` : ""}${pageKey === "people" ? `  <link rel="stylesheet" href="${base}css/people-draft.css">\n` : ""}  <link rel="stylesheet" href="${base}css/site-chrome.css">
   <meta name="description" content="${htmlEscape(description)}">
   <meta property="og:title" content="${htmlEscape(title)} | ${htmlEscape(data.profile.name)}">
   <meta property="og:description" content="${htmlEscape(description)}">
